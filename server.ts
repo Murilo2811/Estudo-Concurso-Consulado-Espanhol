@@ -7,7 +7,6 @@ import express from "express";
 import fs from "fs/promises";
 import path from "path";
 import dotenv from "dotenv";
-import { createServer as createViteServer } from "vite";
 import { Type } from "@google/genai";
 import { generateContent } from "./llm";
 import { validateString, validateEnum, AREA_ID_MAX, SEARCH_MAX } from "./validation";
@@ -35,7 +34,14 @@ async function readDatabase() {
 }
 
 async function writeDatabase(dbData: any) {
-  await fs.writeFile(DATABASE_PATH, JSON.stringify(dbData, null, 2), "utf-8");
+  try {
+    await fs.writeFile(DATABASE_PATH, JSON.stringify(dbData, null, 2), "utf-8");
+  } catch (error) {
+    // ponytail: em host serverless (Vercel) o FS é read-only. A resposta já
+    // devolve os dados gerados, então não derrubamos o endpoint; persistência
+    // real entre requisições exige um datastore (Vercel KV/Postgres/Neon).
+    console.warn("writeDatabase ignorado (FS read-only?):", (error as Error).message);
+  }
 }
 
 // --- API ROUTES ---
@@ -892,6 +898,9 @@ app.post("/api/agent-search", async (req, res) => {
 
 async function startServer() {
   if (process.env.NODE_ENV !== "production") {
+    // Especificador indireto: impede o bundler serverless de empacotar o Vite.
+    const viteModule = "vite";
+    const { createServer: createViteServer } = await import(viteModule);
     const vite = await createViteServer({
       server: { middlewareMode: true },
       appType: "spa",
@@ -912,4 +921,10 @@ async function startServer() {
   });
 }
 
-startServer();
+export default app;
+
+// Em serverless (Vercel) o app é exportado como handler e NÃO abrimos porta.
+// Em host Node tradicional (local/Render/Railway) iniciamos o servidor normal.
+if (!process.env.VERCEL) {
+  startServer();
+}
