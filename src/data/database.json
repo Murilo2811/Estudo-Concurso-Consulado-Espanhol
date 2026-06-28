@@ -1,0 +1,831 @@
+{
+  "areas": [
+    {
+      "id": "visados",
+      "namePt": "Vistos e Regime de Estrangeiros (Visados)",
+      "nameEs": "Visados y Régimen de Extranjería",
+      "icon": "FileText",
+      "summaryPt": "Os vistos são autorizações de trânsito internacional e permanência em território soberano espanhol, dividindo-se de acordo com o Acordo de Schengen e a legislação nacional espanhola. O trâmite é regulado pelo Código de Vistos da União Europeia (Regulamento CE 810/2009) para estadias de curta duração (até 90 dias a cada período de 180 dias) e pela Lei Orgânica 4/2000 (Lei de Estrangeiros) e seu Regulamento (Real Decreto 557/2011) para vistos nacionais de longa duração. Em 2026, com o avanço da mobilidade global e a consolidação do IPREM (Indicador Público de Renta de Efectos Múltiples) e do Salário Mínimo Interprofissional (SMI) como referências financeiras indispensáveis, o entendimento minucioso das categorias de vistos de estudos, residência não lucrativa e teletrabalho internacional (nômade digital) constitui um pilar fundamental nas provas de admissão consular.",
+      "summaryEs": "Los visados constituyen las autorizaciones de tránsito internacional y estancia en territorio soberano español, clasificándose según el Acuerdo de Schengen y la legislación nacional española. El trámite está regulado por el Código de Visados de la Unión Europea (Reglamento CE 810/2009) para estancias de corta duración (hasta 90 días por cada período de 180 días) y por la Ley Orgánica 4/2000 (Ley de Extranjería) y su Reglamento de desarrollo (Real Decreto 557/2011) para visados nacionales de larga duración. En 2026, con el avance de la movilidad global y la consolidación del IPREM (Indicador Público de Renta de Efectos Múltiples) y el Salario Mínimo Interprofesional (SMI) como índices financieros indispensables, el conocimiento minucioso de las categorías de estudios, residencia no lucrativa y teletrabajo internacional (nómada digital) es un pilar fundamental en las oposiciones consulares.",
+      "routinesPt": [
+        {
+          "title": "Visto de Estudos, Pesquisa ou Formação (Art. 37 - 44 RD 557/2011)",
+          "desc": "Destinado a estrangeiros cuja finalidade única ou principal seja realizar cursos, estudos, trabalhos de pesquisa, formação ou práticas não remuneradas na Espanha por período superior a 90 dias.",
+          "steps": [
+            "Matrícula formal em centro de ensino público ou privado autorizado na Espanha para emitir titulações oficiais ou certificados de aproveitamento, com carga horária letiva mínima obrigatória de 20 horas semanais.",
+            "Comprovação de recursos financeiros mínimos equivalentes a 100% do IPREM mensal vigente (€ 600,00 mensais ou correspondente em Reais) para custear a estadia, alojamento e o retorno ao país de origem, demonstrados através de extratos bancários de liquidez imediata.",
+            "Seguro médico privado contratado junto a uma operadora autorizada a atuar em território espanhol, com cobertura integral e equivalente ao Sistema Nacional de Saúde (sem franquias, sem carências e sem copagamentos de qualquer espécie).",
+            "Certidão de antecedentes criminais emitida pela Polícia Federal brasileira (caso a estadia seja superior a 180 dias), com Apostila de Haia e tradução juramentada de alta qualidade para o espanhol.",
+            "Atestado médico oficial emitido por profissional registrado, atestando expressamente que o candidato não sofre de nenhuma das doenças com graves repercussões na saúde pública, conforme as diretrizes do Regulamento Sanitário Internacional de 2005."
+          ],
+          "timeline": "O prazo máximo de resolução pelo consulado é de 1 mês. O visto obtido incorpora a autorização de estadia, mas se a duração for superior a 6 meses, o estrangeiro deve solicitar a TIE (Tarjeta de Identidad de Extranjero) no prazo de 1 mês após a entrada na Espanha.",
+          "legalBasis": "Real Decreto 557/2011, Artigos 37 a 44 (Regulamento da Lei de Estrangeiros na Espanha).",
+          "examNotes": "Muito cobrado em provas teóricas. Atenção: a estadia para fins de estudos não computa tempo para a obtenção da nacionalidade por residência ordinária de 10 anos (Artigo 22 do Código Civil), uma vez que se trata juridicamente de uma 'Estadia' (Estancia) e não de uma 'Residência' legal."
+        },
+        {
+          "title": "Visto de Residência Não Lucrativa (Art. 45 - 49 RD 557/2011)",
+          "desc": "Permite que estrangeiros residam legalmente na Espanha por períodos superiores a 90 dias sem exercer atividades laborais ou profissionais locais, comprovando autonomia financeira passiva estável.",
+          "steps": [
+            "Apresentação de prova documental irrefutável de dispor de meios econômicos suficientes e constantes para o período solicitado (mínimo de 400% do IPREM mensal para o titular principal, equivalente a cerca de € 2.400,00 mensais ou € 28.800,00 anuais).",
+            "Para cada dependente familiar adicional integrado na solicitação cível, comprovar o acréscimo de 100% do IPREM mensal (€ 600,00 adicionais mensais ou € 7.200,00 anuais por familiar).",
+            "Os fundos de subsistência devem provir estritamente de receitas passivas estáveis, tais como aluguéis de imóveis devidamente registrados, pensões públicas/privadas de aposentadoria, dividendos consolidados de ações ou aplicações financeiras de liquidez imediata; rendas de trabalho ativo atual não são computadas.",
+            "Seguro de saúde privado de cobertura completa na Espanha, idêntico às exigências de saúde pública e sem copagamentos.",
+            "Apresentação de certidão de antecedentes criminais do Brasil de inteiro teor (com apostila e tradução) e atestado médico internacional em conformidade com as regras da OMS."
+          ],
+          "timeline": "O consulado dispõe de até 3 meses para emitir a resolução oficial. Caso não haja resposta neste período, ocorre o silêncio administrativo negativo (considera-se a solicitação indeferida por inércia da administração pública). Após a concessão, o solicitante tem 1 mês para retirar o visto física e pessoalmente.",
+          "legalBasis": "Real Decreto 557/2011, Artigos 45 a 49 (Autorização de residência temporal não lucrativa).",
+          "examNotes": "Foco no Exame: o prazo do silêncio para vistos não lucrativos é de 3 meses e é estritamente NEGATIVO. Lembre-se também de que os fundos bancários devem estar preferencialmente depositados em conta de titularidade direta do requerente em instituição financeira homologada."
+        },
+        {
+          "title": "Visto de Residência para Teletrabalhadores Internacionais - Nômade Digital (Ley 14/2013)",
+          "desc": "Destinado a profissionais estrangeiros de fora da UE que prestam serviços de forma remota (via telemática e informática) a empresas localizadas fora da Espanha.",
+          "steps": [
+            "Apresentação de diploma de graduação universitária ou pós-graduação em área técnica correlata, ou, alternativamente, comprovar experiência profissional real e equivalente de no mínimo 3 anos na atividade do teletrabalho pretendido.",
+            "Comprovação de existência de uma relação de trabalho ou profissional de no mínimo 3 meses com a(s) empresa(s) estrangeira(s) contratante(s) sediada(s) fora do território nacional espanhol.",
+            "Acreditar que a empresa para a qual trabalha autoriza expressamente a prestação de serviços na modalidade de teletrabalho a partir de qualquer localidade na Espanha, de forma remota.",
+            "Comprovação de meios de subsistência líquidos estáveis equivalentes a pelo menos 200% do Salário Mínimo Interprofissional (SMI) espanhol vigente (cerca de € 2.640,00 mensais em 2026).",
+            "Acréscimo de 75% do SMI para o segundo familiar integrado no processo de visto (€ 990,00) e 25% do SMI para cada dependente adicional subsequente (€ 330,00 adicionais mensais), junto a seguro de saúde privado."
+          ],
+          "timeline": "As solicitações apresentadas via consular resultam em vistos de residência de até 1 ano. Caso o estrangeiro já esteja legalmente na Espanha e apresente o pedido diretamente ao Ministério de Inclusão, Segurança Social e Migrações, a autorização concedida será de até 3 anos.",
+          "legalBasis": "Lei 14/2013, de 27 de setembro, de apoio aos empreendedores e sua internacionalização (Seção de Mobilidade Internacional).",
+          "examNotes": "Diferença Crítica para Prova Consular: os vistos concedidos sob a égide da Lei de Empreendedores (Lei 14/2013) utilizam o SMI como indexador financeiro, ao passo que os vistos regulados pelo regulamento ordinário de estrangeiros (RD 557/2011) utilizam o IPREM."
+        },
+        {
+          "title": "Visto de Residência para Investidores - Golden Visa (Ley 14/2013)",
+          "desc": "Permite que estrangeiros que realizam investimento imobiliário ou financeiro de grande porte na Espanha obtenham autorização rápida de residência com regime flexível de estada.",
+          "steps": [
+            "Aquisição de bens imóveis na Espanha com investimento mínimo de € 500.000 por cada solicitante principal, livre de quaisquer gravames ou ônus (a hipoteca só é admitida para o valor excedente ao patamar mínimo).",
+            "Alternativamente, aquisição de € 2.000.000 em títulos de dívida pública espanhola ou investimento de € 1.000.000 em ações de empresas espanholas ou depósitos bancários em entidades espanholas.",
+            "Comprovação de dispor de meios financeiros de subsistência de acordo com a regulamentação para o titular e dependentes, além de seguro de saúde privado de cobertura ampla.",
+            "Apresentação de certidão recente do Registro de Imóveis (data de emissão inferior a 90 dias) contendo a informação de domínio e cargas do imóvel adquirido."
+          ],
+          "timeline": "Regime de análise prioritária pela Unidade de Grandes Empresas (UGE). O prazo legal para decisão é de 20 dias úteis. Caso não haja resposta expressa dentro do prazo, opera o silêncio administrativo positivo (solicitação deferida).",
+          "legalBasis": "Lei 14/2013, Artigos 61 a 67 (Seção de Investidores).",
+          "examNotes": "Em provas consulares, destaca-se que este visto dispensa a obrigatoriedade de permanência física mínima na Espanha por mais de 183 dias por ano para manter ou renovar a autorização, o que o torna um regime extremamente atraente e excepcional."
+        }
+      ],
+      "routinesEs": [
+        {
+          "title": "Visado de Estudios, Investigación o Formación (Art. 37 - 44 RD 557/2011)",
+          "desc": "Destinado a extranjeros cuya única o principal finalidad sea realizar cursos, estudios, trabajos de investigación, formación o prácticas no remuneradas en España por un periodo superior a 90 días.",
+          "steps": [
+            "Matrícula formal en un centro de enseñanza público o privado autorizado para impartir titulaciones oficiales o emitir certificados de aprovechamiento, con una carga lectiva mínima obligatoria de 20 horas semanales.",
+            "Acreditación de recursos financieros mínimos equivalentes al 100% del IPREM mensual (€ 600,00 o equivalente en Reales) para sufragar la estancia y el retorno al país de origen.",
+            "Seguro médico privado concertado con una entidad aseguradora autorizada para operar en España, con cobertura total e idéntica a las prestaciones del Sistema Nacional de Salud (sin copagos, sin carencias y sin límites de capital).",
+            "Certificado de antecedentes penales expedido por la Policía Federal de Brasil (para estancias superiores a 180 días), con Apostilla de La Haya y traducción jurada al castellano.",
+            "Certificado médico oficial que acredite que el solicitante no padece enfermedades con repercusiones graves para la salud pública, según el Reglamento Sanitario Internacional de 2005."
+          ],
+          "timeline": "El plazo máximo de resolución por la oficina consular es de 1 mes. El visado concedido incorpora la autorización de estancia, pero si la duración supera los 6 meses, el extranjero deberá solicitar la Tarjeta de Identidad de Extranjero (TIE) en el plazo de 1 mes desde su entrada a España.",
+          "legalBasis": "Real Decreto 557/2011, Artículos 37 a 44 (Reglamento de Extranjería).",
+          "examNotes": "Examen: recuerda que la estancia por estudios no computa como tiempo de residencia legal para la nacionalidad por residencia ordinaria de 10 años (Art. 22 Código Civil) porque es una 'estancia' y no una 'residencia' jurídica."
+        },
+        {
+          "title": "Visado de Residencia No Lucrativa (Art. 45 - 49 RD 557/2011)",
+          "desc": "Permite a extranjeros residir legalmente en España por periodos superiores a 90 días sin realizar actividades laborales o profesionales locales, acreditando autonomía financiera pasiva estable.",
+          "steps": [
+            "Acreditación documental de disponer de medios económicos suficientes y constantes para el período solicitado (mínimo de 400% del IPREM mensual para el titular principal, equivalente a unos € 2.400,00 mensuales o € 28.800,00 anuales).",
+            "Por cada familiar a cargo integrado en la solicitud, se debe acreditar un importe adicional del 100% del IPREM mensual (€ 600,00 adicionales mensuales o € 7.200,00 anuales).",
+            "Los fondos deben proceder de ingresos pasivos estables (alquileres, pensiones públicas o privadas, dividendos, etc.); los ingresos por trabajo en activo actual no son computables.",
+            "Seguro de salud privado de cobertura completa en España, idéntico a las exigencias de la salud pública.",
+            "Presentación de antecedentes penales de Brasil apostillados y traducidos, junto al certificado médico oficial."
+          ],
+          "timeline": "La oficina consular dispone de hasta 3 meses para dictar resolución oficial. Si transcurre dicho plazo sin respuesta, opera el silencio administrativo negativo (solicitud desestimada). Una vez concedido, el interesado tiene 1 mes para retirar el visado personalmente.",
+          "legalBasis": "Real Decreto 557/2011, Artículos 45 a 49.",
+          "examNotes": "Foco de Examen: el plazo de silencio es de 3 meses y es de carácter estrictamente desestimatorio o negativo. Los fondos deben acreditarse con extractos oficiales bancarios con alta liquidez."
+        },
+        {
+          "title": "Visado de Residencia para Teletrabajadores Internacionales - Nómada Digital (Ley 14/2013)",
+          "desc": "Destinado a profesionales extranjeros no comunitarios que prestan servicios en remoto (por medios telemáticos e informáticos) a empresas radicadas fuera de España.",
+          "steps": [
+            "Título universitario o de posgrado en disciplinas afines, o acreditación de experiencia profesional comprobada de al menos 3 años en el sector del teletrabajo solicitado.",
+            "Acreditación de una relación laboral o profesional de al menos 3 meses de antigüedad con la(s) empresa(s) extranjera(s) contratante(s) radicada fuera de España.",
+            "Probar que la empresa autoriza expresamente al trabajador a realizar la prestación laboral en remoto desde España.",
+            "Acreditación de medios económicos suficientes equivalentes a, por lo menos, el 200% del Salario Mínimo Interprofesional (SMI) español vigente (aproximadamente € 2.640,00 mensuales).",
+            "Suma del 75% del SMI para el segundo familiar integrado en el expediente, y un 25% por cada familiar adicional sucesivo."
+          ],
+          "timeline": "Las solicitudes presentadas en la vía consular obtienen un visado de residencia de hasta 1 año. Si se solicita directamente en España ante la Unidad de Grandes Empresas (UGE), la autorización concedida será de hasta 3 años.",
+          "legalBasis": "Ley 14/2013, de 27 de septiembre, de apoyo a los emprendedores y su internacionalización.",
+          "examNotes": "Diferencia Crítica en Exámenes: las autorizaciones de la Ley de Emprendedores se calculan en base al SMI (Salario Mínimo Interprofesional) español, mientras que el Reglamento de Extranjería (RD 557/2011) usa el IPREM."
+        },
+        {
+          "title": "Visado de Residencia para Inversores - Golden Visa (Ley 14/2013)",
+          "desc": "Permite que los inversores extranjeros obtengan autorización de residencia por adquisiciones inmobiliarias o activos financieros de gran envergadura.",
+          "steps": [
+            "Acreditación de adquisición de bienes inmuebles por valor de al menos € 500.000 libre de toda carga y gravamen (el exceso de este valor puede tener hipoteca).",
+            "Alternativamente, acreditar inversión de € 2.000.000 en deuda pública, o € 1.000.000 en acciones de empresas españolas o depósitos bancarios.",
+            "Certificación de dominio y cargas del Registro de la Propiedad expedida dentro de los 90 días anteriores a la solicitud de visado."
+          ],
+          "timeline": "Plazo de resolución urgente de 20 días hábiles en la UGE. El transcurso del plazo sin resolución expresa opera como silencio administrativo estimatorio (positivo).",
+          "legalBasis": "Ley 14/2013, Artículos 61 a 67.",
+          "examNotes": "Muy relevante: este visado no obliga al titular a permanecer en España durante un período mínimo de tiempo al año para mantener o renovar su estatus de residente."
+        }
+      ],
+      "tipsPt": [
+        {
+          "title": "IPREM vs SMI nas Provas Consulares",
+          "content": "Atenção máxima: o IPREM é a referência financeira básica para a concessão de vistos de estudos e residência não lucrativa segundo o Regulamento de Estrangeiros. Porém, vistos sob a égide da Lei de Empreendedores (Lei 14/2013), tais como o Visto de Teletrabalho de Caráter Internacional (Nômade Digital) ou Investidores (Golden Visa), utilizam o SMI (Salário Mínimo Interprofissional) como índice de cálculo. Confundir essas referências é um erro comum em provas operacionais e práticas consulares.",
+          "relevance": "Extrema"
+        },
+        {
+          "title": "O Princípio do Silêncio Administrativo em Estrangeiros",
+          "content": "Na via de solicitação de vistos de residência não lucrativa, o prazo para resposta administrativa é de 3 meses. Caso o consulado não decida formalmente no prazo legal, a solicitação é considerada indeferida por força do silêncio administrativo negativo (Artigo 48.4 do RD 557/2011). Já na solicitação de visto de estudos, o prazo é de 1 mês. Decorrido o prazo sem resolução, também opera o silêncio negativo.",
+          "relevance": "Alta"
+        },
+        {
+          "title": "Apostila de Haia e Tradução Juramentada",
+          "content": "Todo documento público brasileiro (como atestados de antecedentes da Polícia Federal ou certidões de nascimento) que deva surtir efeitos legais perante o Consulado da Espanha no Brasil deve, obrigatoriamente, ser apostilado de acordo com a Convenção da Haia e, posteriormente, traduzido por um Tradutor Público Juramentado inscrito na junta comercial correspondente ou autorizado na Espanha. Traduções simples não possuem validade jurídica para processamento oficial.",
+          "relevance": "Alta"
+        }
+      ],
+      "tipsEs": [
+        {
+          "title": "IPREM vs SMI en las Oposiciones Consulares",
+          "content": "Atención máxima: el IPREM es la referencia financiera básica para la concesión de visados de estudios y residencia no lucrativa de acuerdo con el Reglamento de Extranjería. Sin embargo, los visados bajo la Ley de Emprendedores (Ley 14/2013), como el de Teletrabajador Internacional (Nómada Digital) o Inversores (Golden Visa), utilizan el SMI (Salario Mínimo Interprofesional) como índice de cálculo. Confundir estas referencias es un error común en los exámenes operativos.",
+          "relevance": "Extrema"
+        },
+        {
+          "title": "El Principio del Silencio Administrativo en Extranjería",
+          "content": "En la solicitud de visados de residencia no lucrativa, el plazo de resolución es de 3 meses. Si la oficina consular no dicta resolución expresa en plazo, la solicitud se entenderá desestimada por silencio administrativo negativo (Art. 48.4 del RD 557/2011). En visados de estudios, el plazo es de 1 mes y el transcurso sin resolución también opera como silencio negativo.",
+          "relevance": "Alta"
+        },
+        {
+          "title": "Apostilla de La Haya y Traducción Jurada",
+          "content": "Cualquier documento público brasileño (como antecedentes penales o actas de estado civil) que deba surtir efectos legales ante el Consulado de España en Brasil debe ser apostillado de acuerdo con el Convenio de La Haya y, posteriormente, traducido por un Traductor Jurado de España. Las traducciones simples carecen de validez jurídica para trámites oficiales.",
+          "relevance": "Alta"
+        }
+      ],
+      "questions": [
+        {
+          "id": "v1",
+          "questionPt": "De acordo com o Regulamento de Estrangeiros (Real Decreto 557/2011), qual é a consequência jurídica se a administração consular não emitir uma resposta formal no prazo de 3 meses para uma solicitação de visto de residência não lucrativa?",
+          "questionEs": "De acuerdo con el Reglamento de Extranjería (Real Decreto 557/2011), ¿cuál es la consecuencia jurídica si la administración consular no emite una respuesta formal en el plazo de 3 meses para una solicitud de visado de residencia no lucrativa?",
+          "optionsPt": [
+            "A solicitação é considerada aceita por silêncio administrativo positivo.",
+            "O processo é arquivado provisoriamente por inércia do solicitante.",
+            "Opera o silêncio administrativo negativo, considerando-se a solicitação desestimada.",
+            "O prazo é prorrogado automaticamente por mais 3 meses sem necessidade de petição."
+          ],
+          "optionsEs": [
+            "La solicitud se considera aprobada por silencio administrativo positivo.",
+            "El expediente se archiva provisionalmente por inactividad del solicitante.",
+            "Opera el silencio administrativo negativo, entendiéndose la solicitud desestimada.",
+            "El plazo se prorroga automáticamente por otros 3 meses sin necesidad de petición."
+          ],
+          "correctIndex": 2,
+          "explanationPt": "Segundo o Artigo 48.4 do Real Decreto 557/2011, decorrido o prazo de 3 meses para a resolução de solicitações de visto de residência não lucrativa sem resposta expressa, a solicitação deve ser considerada indeferida devido ao silêncio administrativo negativo.",
+          "explanationEs": "Según el Artículo 48.4 del Real Decreto 557/2011, transcurrido el plazo de 3 meses para resolver solicitudes de visado de residencia no lucrativa sin respuesta expresa, la solicitud se considerará desestimada por silencio administrativo negativo.",
+          "category": "visados"
+        },
+        {
+          "id": "v2",
+          "questionPt": "Para a concessão do Visto de Teletrabalhador de Caráter Internacional (Nômade Digital) sob a égide da Lei 14/2013, qual índice é utilizado para o cálculo dos recursos financeiros exigidos do solicitante principal e qual a sua porcentagem?",
+          "questionEs": "Para la concesión del Visado de Teletrabajador de Carácter Internacional (Nómada Digital) bajo el marco de la Ley 14/2013, ¿qué índice se utiliza para el cálculo de los recursos financieros exigidos al solicitante principal y cuál es su porcentaje?",
+          "optionsPt": [
+            "100% do IPREM (Indicador Público de Renta de Efectos Múltiples) mensal.",
+            "400% do IPREM (Indicador Público de Renta de Efectos Múltiples) anual.",
+            "Pelo menos 200% do SMI (Salário Mínimo Interprofissional) espanhol mensal.",
+            "Pelo menos 300% do IPREM (Indicador Público de Renta de Efectos Múltiples) mensal."
+          ],
+          "optionsEs": [
+            "El 100% del IPREM (Indicador Público de Renta de Efectos Múltiples) mensual.",
+            "El 400% del IPREM (Indicador Público de Renta de Efectos Múltiples) anual.",
+            "Al menos el 200% del SMI (Salario Mínimo Interprofesional) español mensual.",
+            "Al menos el 300% del IPREM (Indicador Público de Renta de Efectos Múltiples) mensual."
+          ],
+          "correctIndex": 2,
+          "explanationPt": "A Lei 14/2013 (Lei de Empreendedores) utiliza o Salário Mínimo Interprofissional (SMI) espanhol como base de cálculo financeira para vistos de residência para profissionais internacionais, exigindo 200% do SMI para o titular principal, ao contrário dos vistos nacionais tradicionais que usam o IPREM.",
+          "explanationEs": "La Ley 14/2013 (Ley de Emprendedores) utiliza el Salario Mínimo Interprofesional (SMI) español como base de cálculo financiera para los visados de residencia para profesionales internacionales, exigiendo el 200% del SMI para el titular principal, al contrario que los visados nacionales tradicionales que utilizan el IPREM.",
+          "category": "visados"
+        }
+      ]
+    },
+    {
+      "id": "nacionalidad",
+      "namePt": "Nacionalidade Espanhola (Nacionalidad)",
+      "nameEs": "Nacionalidad Española",
+      "icon": "Award",
+      "summaryPt": "O direito à nacionalidade espanhola é regido de forma estrita pelos Artigos 17 a 26 do Código Civil espanhol, subdividindo-se em aquisição originária (por nascimento de pai ou mãe espanhol, de acordo com o princípio do 'ius sanguinis') e aquisição não originária (por opção, por residência, por carta de natureza ou por posse de estado). O âmbito consular foca massivamente nas solicitações de nacionalidade por opção destinadas à comunidade de descendentes residentes no Brasil. Dentre estas modalidades, destaca-se atualmente o regime extraordinário da Lei de Memória Democrática (LMD - Lei 20/2022), uma legislação reparadora temporária que estende o direito de aquisição de nacionalidade originária a filhos e netos de cidadãos espanhóis exilados e de mulheres espanholas que perderam a nacionalidade antes da Carta Magna de 1978.",
+      "summaryEs": "El derecho a la nacionalidad española está regulado de forma estricta por los Artículos 17 a 26 del Código Civil español, subdividiéndose en adquisición originaria (por nacimiento de padre o madre español, conforme al principio 'ius sanguinis') y adquisición no originaria (por opción, por residencia, por carta de naturaleza o por posesión de estado). El ámbito consular se centra de manera masiva en las solicitudes de nacionalidad por opción destinadas a la comunidad de descendientes residentes en Brasil. Entre estas modalidades, destaca actualmente el régimen extraordinario de la Ley de Memoria Democrática (LMD - Ley 20/2022), una legislación reparadora de carácter temporal que amplía el derecho de opción a hijos y nietos de ciudadanos españoles exiliados y de mujeres españoles que perdieron la nacionalidad antes de la Carta Magna de 1978.",
+      "routinesPt": [
+        {
+          "title": "Opção pela Lei de Memória Democrática (LMD - Ley 20/2022)",
+          "desc": "Permite que filhos e netos de pessoas de origem espanhola que sofreram perseguição política ou exílio, bem como de mães espanholas prejudicadas historicamente, obtenham nacionalidade espanhola de origem.",
+          "steps": [
+            "Enquadramento jurídico preciso em um dos quatro Anexos operacionais definidos pela instrução técnica do Ministério da Justiça espanhol.",
+            "Anexo I: Pessoas nascidas fora da Espanha filhas ou netas de quem teria sido originariamente espanhol, e filhos/netos de exilados políticos ou econômicos que perderam ou renunciaram à nacionalidade.",
+            "Anexo II: Filhos nascidos fora da Espanha de mulheres espanholas que perderam compulsoriamente a sua nacionalidade devido ao casamento com cidadãos estrangeiros antes da vigência da Constituição de 1978.",
+            "Anexo III: Filhos e filhas maiores de idade de pessoas de origem espanhola a quem lhes foi reconhecida a nacionalidade originária em virtude da LMD ou da anterior Lei de Memória Histórica de 2007.",
+            "Solicitação oficial de certidão literal de nascimento do ascendente espanhol ao correspondente Registro Civil na Espanha (emitida nos últimos 2 anos), acompanhada de cadeia contínua de certidões brasileiras em inteiro teor, todas apostiladas e com tradução juramentada profissional."
+          ],
+          "timeline": "O prazo de vigência extraordinário da LMD foi prorrogado formalmente pelo Conselho de Ministros da Espanha até o final de 2025/2026. O tempo de análise de pastas nos consulados do Brasil oscila entre 6 e 18 meses, dada a alta densidade documental.",
+          "legalBasis": "Lei 20/2022, de 19 de outubro, de Memória Democrática (Disposição Adicional Oitava).",
+          "examNotes": "Foco no Exame: o direito estabelecido na LMD concede nacionalidade espanhola 'de origem' (de origen) com efeitos retroativos, o que significa um tratamento jurídico substancialmente superior à opção ordinária comum regulada no Código Civil."
+        },
+        {
+          "title": "Conservação da Nacionalidade (Art. 24.3 do Código Civil)",
+          "desc": "Procedimento consular preventivo obrigatório destinado a espanhóis nascidos e residentes no estrangeiro, filhos de pais espanhóis também nascidos no estrangeiro, para impedir a perda por decurso de prazo.",
+          "steps": [
+            "Preenchimento e assinatura do formulário formal de declaração de conservação endereçado ao Encarregado do Registro Civil Consular correspondente.",
+            "Acreditar ter atingido a maioridade civil de 18 anos ou estar legalmente emancipado de acordo com a lei civil.",
+            "Apresentação da via original da certidão literal de nascimento espanhola emitida pela seção consular de origem e do passaporte biométrico espanhol atual.",
+            "Declaração expressa e solene de vontade de conservar a nacionalidade espanhola prestada presencialmente perante o Cônsul de Carreira antes de completar o prazo decadencial improrrogável de 3 anos."
+          ],
+          "timeline": "O trâmite deve ser executado estritamente no prazo de 3 anos a contar do dia seguinte à maioridade ou emancipação (ou seja, dos 18 anos completos até o dia anterior a completar 21 anos). A inércia resulta na perda automática de pleno direito.",
+          "legalBasis": "Artigo 24, parágrafo 3º do Código Civil Espanhol.",
+          "examNotes": "Pegadinha de Concurso: a mera renovação do passaporte espanhol ou a inscrição consular ordinária de residência NÃO impede a perda automática por decurso de prazo sob o Artigo 24.3. É absolutamente obrigatório assinar a Ata de Conservação."
+        },
+        {
+          "title": "Recuperação da Nacionalidade Espanhola (Art. 26 do Código Civil)",
+          "desc": "Processo administrativo pelo qual um cidadão espanhol que perdeu a sua nacionalidade (ex: por não conservação aos 21 anos) recupera os direitos e o status jurídico original.",
+          "steps": [
+            "Estar previamente inscrito no Registro de Matrícula Consular correspondente ao domicílio eleitoral atual no Brasil (Alta de Residente).",
+            "Apresentação de declaração solene de vontade de recuperar a nacionalidade espanhola prestada pessoalmente perante o Encarregado do Registro Civil Consular.",
+            "Requisito legal geral da lei espanhola: ser residente legal na Espanha. Todavia, os cidadãos emigrantes e seus filhos de origem gozam de dispensa geral automática conferida pelo Ministério da Justiça espanhol, permitindo a finalização direta no consulado.",
+            "Processamento e averbação por inscrição marginal da recuperação junto ao assento original literal de nascimento espanhol do cidadão."
+          ],
+          "timeline": "Processado e lavrado em prazo estimado entre 3 a 6 meses pelas autoridades do Registro Consular.",
+          "legalBasis": "Artigo 26 do Código Civil Espanhol (Recuperação da Nacionalidade).",
+          "examNotes": "Muito relevante: a dispensa de residência legal para a recuperação é uma prerrogativa geral discricionária outorgada pelo Ministério da Justiça que abrange todos os emigrantes espanhóis e seus descendentes diretos de primeiro grau."
+        }
+      ],
+      "routinesEs": [
+        {
+          "title": "Opción por la Ley de Memoria Democrática (LMD - Ley 20/2022)",
+          "desc": "Permite que hijos y nietos de personas de origen español que sufrieron persecución política o exilio, así como de madres españolas perjudicadas históricamente, obtengan la nacionalidad española de origen.",
+          "steps": [
+            "Encuadramiento jurídico preciso en alguno de los Anexos regulados por la instrucción técnica del Ministerio de Justicia.",
+            "Anexo I: Nacidos fuera de España cuyo progenitor o abuelo hubiera sido originariamente español, y personas que opten por haber sido hijos de exiliados.",
+            "Anexo II: Hijos nacidos en el extranjero de mujeres españolas que perdieron su nacionalidad por contraer matrimonio con extranjeros con anterioridad a la vigencia de la Constitución de 1978.",
+            "Anexo III: Hijos mayores de edad de aquellos españoles a quienes les fue reconocida su nacionalidad de origen en virtud de la LMD o de la Ley de Memoria Histórica de 2007.",
+            "Obtención de certificación literal del ascendiente español (expedida hace menos de 2 años por el Registro de origen) y cadena sucesoria brasileña apostillada y traducida por traductor jurado."
+          ],
+          "timeline": "El plazo de vigencia extraordinaria de la LMD ha sido prorrogado formalmente por el Consejo de Ministros hasta finales de 2025/2026. Los plazos medios consulares oscilan entre los 6 y los 18 meses.",
+          "legalBasis": "Ley 20/2022, de 19 de octubre, de Memoria Democrática (Disposición Adicional Octava).",
+          "examNotes": "Muy cobrado: la LMD permite adquirir la nacionalidad española con carácter 'de origen', lo cual otorga un estatus jurídico superior e irreversible frente a otras opciones comunes."
+        },
+        {
+          "title": "Conservación de la Nacionalidad (Art. 24.3 del Código Civil)",
+          "desc": "Procedimiento consular preventivo obligatorio destinado a españoles nacidos y residentes en el extranjero, hijos de padres españoles también nacidos en el extranjero, para impedir la pérdida por transcurso de plazo.",
+          "steps": [
+            "Cumplimentación de la declaración formal de conservación ante el Encargado del Registro Civil Consular de su jurisdicción.",
+            "Haber alcanzado la mayoría de edad (18 años) o encontrarse legalmente emancipado según el Código Civil.",
+            "Aportar partida literal de nacimiento española de origen y pasaporte español biométrico activo.",
+            "Comparecencia personal e ineludible ante el Cónsul de Carrera para manifestar y firmar solemnemente la declaración de conservar la nacionalidad española."
+          ],
+          "timeline": "Debe efectuarse obligatoriamente en el plazo improrrogable de 3 años desde la mayoría de edad (estrictamente entre los 18 y los 21 años). La inacción produce la pérdida automática.",
+          "legalBasis": "Artículo 24, párrafo 3º del Código Civil Español.",
+          "examNotes": "Trampa del Examen: renovar el pasaporte o realizar el alta consular común no interrumpe el plazo de caducidad del Art. 24.3. Es imprescindible firmar el Acta de Conservación en el Registro Civil."
+        },
+        {
+          "title": "Recuperación de la Nacionalidad Española (Art. 26 del Código Civil)",
+          "desc": "Proceso administrativo por el cual un ciudadano que perdió su nacionalidad (ej: por no conservación a los 21 años) recupera los derechos y el estatus jurídico original.",
+          "steps": [
+            "Inscripción o actualización previa en el Registro de Matrícula Consular como Residente en su circunscripción en Brasil.",
+            "Declaración de voluntad expresa de recuperar la nacionalidad firmada ante el Encargado del Registro Civil Consular.",
+            "Acreditación de la dispensa general de residencia legal en España (otorgada de forma general a todos los emigrantes y sus hijos por el Ministerio de Justicia).",
+            "Inscripción final de la recuperación al margen del asiento literal de nacimiento español correspondiente."
+          ],
+          "timeline": "Suele tramitarse e inscribirse en un plazo medio de entre 3 y 6 meses.",
+          "legalBasis": "Artículo 26 del Código Civil Español.",
+          "examNotes": "La dispensa del requisito de residencia legal en España para recuperar la nacionalidad es una prerrogativa ministerial que beneficia permanentemente a los emigrantes y sus hijos directos."
+        }
+      ],
+      "tipsPt": [
+        {
+          "title": "Artigo 24 do Código Civil - Perda Crítica",
+          "content": "Memorize para a prova: O Artigo 24 do Código Civil dita as causas de perda automática. A causa principal (Art. 24.1) afeta emancipados residentes no exterior que adquirem voluntariamente outra nacionalidade (ex: naturalização brasileira de espanhol de origem) ou usem exclusivamente a que tinham atribuída antes da emancipação. Perdem se não declararem vontade de conservar em 3 anos. Já o Art. 24.3 trata especificamente de espanhóis de 2ª geração nascidos no exterior (filhos de espanhóis também nascidos no exterior), cuja perda é evitada apenas pela conservação expressa entre 18 e 21 anos.",
+          "relevance": "Extrema"
+        },
+        {
+          "title": "Dispensa de Residência para Recuperação",
+          "content": "A regra geral do Código Civil (Art. 26.1.a) estabelece que para recuperar a nacionalidade espanhola é preciso ser residente legal na Espanha. No entanto, o Artigo 26.2 outorga ao Ministério da Justiça a faculdade de dispensar esse requisito, e existe uma dispensa geral consolidada para todos os espanhóis emigrantes e seus filhos, permitindo-lhes efetuar a recuperação diretamente no Registro Civil Consular no exterior.",
+          "relevance": "Alta"
+        },
+        {
+          "title": "CCSE e Dispensa de DELE para Brasileiros",
+          "content": "Para solicitações de nacionalidade espanhola por residência (Art. 22 CC), o candidato deve aprovar o exame CCSE (conhecimentos constitucionais e socioculturais) gerido pelo Instituto Cervantes. Quanto ao DELE (conhecimento do idioma), nacionais de países com o espanhol como língua oficial são isentos. Brasileiros não são nativos de espanhol, mas possuem isenção especial se comprovarem ensino médio ou superior cursado em português sob regras bilaterais, embora devam realizar a prova CCSE sem exceções.",
+          "relevance": "Média"
+        }
+      ],
+      "tipsEs": [
+        {
+          "title": "Artículo 24 del Código Civil - Pérdida Crítica",
+          "content": "Memoriza para el examen: El Artículo 24 del Código Civil dicta las causas de pérdida automática. La causa principal (Art. 24.1) afecta a emancipados residentes en el extranjero que adquieran voluntariamente otra nacionalidad (ej: naturalización de español de origen) o usen exclusivamente la que tenían atribuida antes de la emancipación. Pierden si no declaran voluntad de conservar en 3 años. El Art. 24.3 trata de españoles de 2ª generación nacidos en el extranjero, cuya pérdida se evita por conservación expresa entre los 18 y 21 años.",
+          "relevance": "Extrema"
+        },
+        {
+          "title": "Dispensa de Residencia para la Recuperación",
+          "content": "La regla general del Código Civil (Art. 26.1.a) establishes que para recuperar la nacionalidad española se requiere ser residente legal en España. Sin embargo, el Artículo 26.2 otorga al Ministerio de Justicia la facultad de dispensar este requisito, y existe una dispensa general consolidada para todos los españoles emigrantes y sus hijos, permitiéndoles realizar la recuperación directamente en el Consulado en el extranjero.",
+          "relevance": "Alta"
+        },
+        {
+          "title": "CCSE y Dispensa de DELE para Brasileños",
+          "content": "Para solicitudes de nacionalidad española por residencia (Art. 22 CC), el candidato debe aprobar el examen CCSE (conocimientos constitucionales y socioculturales). En cuanto al DELE (conocimiento del idioma), los nacionales de países de habla hispana están exentos. Los brasileños poseen exención especial si acreditan estudios secundarios o universitarios cursados en portugués, aunque deben realizar el examen CCSE sin excepciones.",
+          "relevance": "Media"
+        }
+      ],
+      "questions": [
+        {
+          "id": "n1",
+          "questionPt": "Considere que um cidadão espanhol nascido no Brasil, cujos pais espanhóis também nasceram no Brasil, completou 18 anos de idade e deseja evitar a perda automática de sua nacionalidade. Com base no Artigo 24.3 do Código Civil espanhol, qual é o requisito e o prazo para este fim?",
+          "questionEs": "Considere que un ciudadano español nacido en Brasil, cuyos padres españoles también nacieron en Brasil, cumplió los 18 años de edad y desea evitar la pérdida automática de su nacionalidad. Con base en el Artículo 24.3 del Código Civil español, ¿cuál es el requisito y el plazo para este fin?",
+          "optionsPt": [
+            "Deve morar na Espanha por pelo menos 1 ano até completar 25 anos.",
+            "Deve realizar uma declaração expressa de conservação no Consulado no prazo de 3 anos (até os 21 anos).",
+            "Basta renovar o passaporte espanhol de 5 em 5 anos, não havendo prazo limite.",
+            "Deve prestar o serviço militar obrigatório espanhol ou filiar-se a partido político espanhol."
+          ],
+          "optionsEs": [
+            "Debe vivir en España al menos 1 año antes de cumplir los 25 años.",
+            "Debe realizar una declaración expresa de conservación en el Consulado en el plazo de 3 años (hasta los 21 años).",
+            "Basta con renovar el pasaporte español de 5 en 5 años, no habiendo plazo límite.",
+            "Debe prestar el servicio militar obligatorio español o afiliarse a un partido político español."
+          ],
+          "correctIndex": 1,
+          "explanationPt": "O Artigo 24.3 do Código Civil espanhol dita que os espanhóis nascidos no exterior e que o sejam por serem filhos de espanhóis também nascidos no exterior perderão a nacionalidade se não declararem expressamente sua vontade de conservá-la ao encarregado do Registro Civil no prazo de 3 anos a contar da maioridade ou emancipação.",
+          "explanationEs": "El Artículo 24.3 del Código Civil español dicta que los españoles nacidos en el extranjero e hijos de españoles también nacidos en el extranjero perderán la nacionalidad si no declaran expresamente su voluntad de conservarla al encargado del Registro Civil en el plazo de 3 años a contar desde la mayoría de edad o emancipación.",
+          "category": "nacionalidad"
+        },
+        {
+          "id": "n2",
+          "questionPt": "A Lei da Memória Democrática (Lei 20/2022) estipula o direito de opção à nacionalidade espanhola de origem. Qual é o enquadramento previsto pelo Anexo II desta legislação?",
+          "questionEs": "La Ley de Memoria Democrática (Ley 20/2022) estipula el derecho de opción a la nacionalidad española de origen. ¿Cuál es el encuadramiento previsto por el Anexo II de esta legislación?",
+          "optionsPt": [
+            "Netos de cidadãos nascidos na Espanha que perderam a nacionalidade devido ao exílio.",
+            "Filhos maiores de idade daqueles espanhóis cuja nacionalidade de origem foi reconhecida na vigência da LMD ou da Lei 52/2007.",
+            "Filhos nascidos no exterior de mulheres espanholas que perderam sua nacionalidade por casamento com estrangeiros antes da Constituição de 1978.",
+            "Cidadãos sefarditas de origem espanhola que comprovem vinculação sociocultural especial."
+          ],
+          "optionsEs": [
+            "Nietos de ciudadanos nacidos en España que perdieron la nacionalidad debido al exilio.",
+            "Hijos mayores de edad de aquellos españoles cuya nacionalidad de origen fue reconocida en la vigencia de la LMD o de la Ley 52/2007.",
+            "Hijos nacidos en el extranjero de mujeres españolas que perdieron su nacionalidad por matrimonio con extranjeros antes de la Constitución de 1978.",
+            "Ciudadanos sefardíes de origen español que comprueben vinculación sociocultural especial."
+          ],
+          "correctIndex": 2,
+          "explanationPt": "O Anexo II da LMD foca estritamente em reparar a discriminação de gênero histórica, permitindo a opção de nacionalidade de origem para filhos e filhas de mulheres espanholas que perderam a nacionalidade espanhola devido ao casamento compulsório com cidadãos estrangeiros sob legislações anteriores à Constituição de 1978.",
+          "explanationEs": "El Anexo II de la LMD se enfoca estrictamente en reparar la discriminación de género histórica, permitiendo la opción de nacionalidad de origen para hijos e hijas de mujeres españolas que perdieron la nacionalidad española debido al matrimonio compulsorio con ciudadanos extranjeros bajo legislaciones anteriores a la Constitución de 1978.",
+          "category": "nacionalidad"
+        }
+      ]
+    },
+    {
+      "id": "registro_civil",
+      "namePt": "Registro Civil Consular (Registro Civil)",
+      "nameEs": "Registro Civil Consular",
+      "icon": "Users",
+      "summaryPt": "O Registro Civil Consular atua como uma delegação oficial do Registro Civil Central de Madri, sendo responsável por assentar de forma fidedigna os atos de estado civil (nascimento, casamento, óbito e tutela) que afetem cidadãos espanhóis sob a jurisdição do Consulado Geral da Espanha no Brasil. O trâmite é regulado historicamente pela Lei de 1957 e, de forma plenamente atualizada, pela nova Lei 20/2011 do Registro Civil. Esta legislação moderna introduziu o revolucionário sistema DICIREG (Dirección General de Seguridad Jurídica y Fe Pública), que extingue progressivamente o uso físico do tradicional 'Livro de Família' e o substitui por um Registro Individual digital único para cada cidadão, associado a um Código Seguro de Verificação (CSV).",
+      "summaryEs": "El Registro Civil Consular actúa como delegación oficial del Registro Civil Central de Madrid, encargándose de asentar de forma fidedigna los actos del estado civil (nacimiento, matrimonio, defunción y tutela) que afecten a ciudadanos españoles bajo la demarcación del Consulado General de España en Brasil. El trámite está regulado históricamente por la Ley de 1957 y, de forma plenamente actualizada, por la nueva Ley 20/2011 del Registro Civil. Esta legislación moderna introdujo el revolucionario sistema DICIREG, que extingue progresivamente el uso físico del tradicional 'Libro de Familia' y lo sustituye por un Registro Individual digital único para cada ciudadano, asociado a un Código Seguro de Verificación (CSV).",
+      "routinesPt": [
+        {
+          "title": "Inscrição Consular de Nascimento (Art. 44 e ss. da Lei de Registro Civil)",
+          "desc": "Permite transcrever o nascimento ocorrido no Brasil de um filho de cidadão espanhol para que este possa obter a nacionalidade e o correspondente passaporte.",
+          "steps": [
+            "Acessar o portal consular eletrônico oficial e preencher com dados precisos a folha declaratória de nascimento (Hoja Declaratoria de Datos de Nacimiento).",
+            "Apresentar a certidão brasileira original de nascimento em inteiro teor do registrado emitida pelo respectivo cartório brasileiro nos últimos 6 meses, com Apostila de Haia e devida tradução juramentada.",
+            "Certidão literal de nascimento espanhola do genitor espanhol que confere o direito, emitida pelo Registro Civil na Espanha ou consulado correspondente há menos de 6 meses.",
+            "Apresentar certidão brasileira de nascimento simples ou de inteiro teor do cônjuge estrangeiro e certidão de casamento dos pais (caso casados).",
+            "Comprovação de identidade e domicílio de ambos os genitores através de RG brasileiro ativo, carteira nacional de habilitação (CNH) ou passaporte espanhol ativo."
+          ],
+          "timeline": "O registro consubstancia uma certidão literal de nascimento espanhola e o Código Seguro de Verificação (CSV). O tempo padrão de transcrição consular em São Paulo varia de 1 a 3 meses.",
+          "legalBasis": "Lei 20/2011, de 21 de julho, do Registro Civil (Artigos 44 a 48 - Seção de Nascimento).",
+          "examNotes": "Foco no Exame: sob as diretrizes do sistema digitalizado DICIREG, o registro de nascimento dá lugar à criação de um Registro Individual eletrônico para o registrado, que substitui plenamente a anotação manual e a entrega física do Livro de Família."
+        },
+        {
+          "title": "Inscrição Consular de Casamento (Art. 58 da Lei de Registro Civil)",
+          "desc": "Transcreve casamentos celebrados em cartórios brasileiros envolvendo cidadão espanhol para conferir plena validade civil ao ato na Espanha.",
+          "steps": [
+            "Envio completo e digitalizado da Folha Declaratória de Casamento oficial acompanhada de dados de identificação dos consortes.",
+            "Certidão brasileira de casamento emitida em inteiro teor original, devidamente apostilada nos termos da Convenção da Haia e com tradução juramentada.",
+            "Apresentação da certidão literal de nascimento do cônjuge espanhol emitida pelas autoridades espanholas nos últimos 6 meses.",
+            "Apresentação de certidão brasileira de nascimento do cônjuge estrangeiro (com apostila e tradução juramentada).",
+            "Realização compulsória da audiência reservada (entrevista pessoal separada e confidencial de cada cônjuge) com o agente consular para descartar fraudes legais ou casamentos simulados de conveniência."
+          ],
+          "timeline": "O processamento final e expedição do assento oficial com Código Individual eletrônico consolidado leva de 3 a 6 meses. O ato administrativo é gratuito.",
+          "legalBasis": "Lei 20/2011, de 21 de julho, do Registro Civil (Artigo 58 - Inscrição do Casamento).",
+          "examNotes": "Foco no Exame: a Audiência Reservada é regulada pela instrução de 9 de janeiro de 1995 da Direção-Geral de Registros e Notariado, sendo de aplicação imperativa para verificar o consentimento real e espontâneo dos cônjuges."
+        },
+        {
+          "title": "Inscrição Consular de Óbito (Art. 62 da Lei de Registro Civil)",
+          "desc": "Procedimento necessário para inscrever o falecimento de um cidadão espanhol ocorrido no exterior e proceder à baixa eleitoral e previdenciária.",
+          "steps": [
+            "Apresentação da folha declaratória de óbito devidamente preenchida e assinada por familiar de primeiro grau ou representante legal do de cujus.",
+            "Apresentação da certidão brasileira de óbito em inteiro teor (original) contendo apostila de Haia e tradução juramentada de alta fidelidade.",
+            "Entrega para inutilização física do passaporte espanhol original e documento de identidade nacional (DNI) espanhol do falecido.",
+            "Cópia da certidão literal de nascimento do de cujus espanhol para localização rápida do assento original no arquivo consular ou central."
+          ],
+          "timeline": "A transcrição do falecimento é realizada em caráter de urgência prioritária pelo consulado, sendo averbada e concluída em um prazo célere de até 5 dias úteis.",
+          "legalBasis": "Lei 20/2011 do Registro Civil (Artigo 62 - Inscrição do Óbito).",
+          "examNotes": "Dado relevante para exames: a transcrição imediata do óbito junto ao Registro Civil Consular é um passo pré-requisito para habilitar a transmissão de pensão de viuvez espanhola e a abertura de inventário internacional."
+        }
+      ],
+      "routinesEs": [
+        {
+          "title": "Inscripción Consular de Nacimiento (Art. 44 y ss. de la Ley de Registro Civil)",
+          "desc": "Permite transcribir el nacimiento ocurrido en Brasil de un hijo de ciudadano español para que este pueda obtener la nacionalidad y el correspondiente pasaporte.",
+          "steps": [
+            "Cumplimentar adecuadamente la hoja declaratoria de datos de nacimiento sin enmiendas ni tachaduras.",
+            "Presentar la certificación brasileña de nacimiento de entero contenido original, con Apostilla de La Haya y traducción jurada al castellano.",
+            "Certificación literal de nacimiento del progenitor español expedida por el Registro Civil español o consulado en los últimos 6 meses.",
+            "Certificado de nacimiento simple o de entero contenido del progenitor extranjero apostillado.",
+            "Presentar documento de identidad de ambos progenitores de curso legal."
+          ],
+          "timeline": "El registro digitalizado se consolida con un Código Seguro de Verificación (CSV). El plazo medio de transcripción varía de 1 a 3 meses.",
+          "legalBasis": "Ley 20/2011, de 21 de julio, del Registro Civil (Artículos 44 a 48).",
+          "examNotes": "Examen: bajo el sistema DICIREG, cada nacido obtiene un 'Registro Individual' electrónico que reemplaza la antigua expedición física del Libro de Familia."
+        },
+        {
+          "title": "Inscripción Consular de Matrimonio (Art. 58 de la Ley de Registro Civil)",
+          "desc": "Transcribe matrimonios celebrados ante las autoridades brasileñas que involucren a un ciudadano español para otorgar plena validez civil al acto en España.",
+          "steps": [
+            "Entrega de la hoja declaratoria de datos de matrimonio oficial firmada por ambos contrayentes.",
+            "Aportar certificación brasileña de matrimonio en entero contenido, con Apostilla de La Haya y traducción jurada al castellano.",
+            "Aportar partida literal de nacimiento del cónyuge español y partida brasileña del cónyuge extranjero.",
+            "Someterse obligatoriamente a la audiencia reservada (entrevista de matrimonio por separado ante el Cónsul) para comprobar la inexistencia de fraude."
+          ],
+          "timeline": "La transcripción y asignación del Código Individual toma de 3 a 6 meses. Trámite enteramente gratuito.",
+          "legalBasis": "Ley 20/2011, de 21 de julio, del Registro Civil (Artículo 58).",
+          "examNotes": "La Audiencia Reservada es un trámite obligatorio según la instrucción de 9 de enero de 1995 de la DGRN para evitar los matrimonios de complacencia."
+        },
+        {
+          "title": "Inscripción Consular de Defunción (Art. 62 de la Ley de Registro Civil)",
+          "desc": "Procedimiento necesario para inscribir el fallecimiento de un ciudadano español ocurrido en el extranjero y proceder a la baja electoral y de seguridad social.",
+          "steps": [
+            "Presentar hoja declaratoria de defunción cumplimentada por familiar o representante.",
+            "Certificación brasileña de defunción de entero contenido original con Apostilla de La Haya y traducción jurada al castellano.",
+            "Pasaporte español físico y DNI original del difunto para su inutilización física por la oficina consular."
+          ],
+          "timeline": "Expedido y registrado de urgencia máxima en un periodo de hasta 5 días hábiles.",
+          "legalBasis": "Ley 20/2011 del Registro Civil (Artículo 62).",
+          "examNotes": "La inscripción consular del fallecimiento es un requisito ineludible para el cobro de pensiones de viudedad u orfandad ante la Seguridad Social española."
+        }
+      ],
+      "tipsPt": [
+        {
+          "title": "O Fim do Livro de Família no DICIREG",
+          "content": "Super importante para exames: A Lei 20/2011 do Registro Civil (em vigor pleno e implementação progressiva) eliminou o tradicional documento físico 'Libro de Familia'. Agora, cada cidadão recebe no momento do nascimento um 'Registro Individual' eletrônico único com um código pessoal. As atualizações civis (casamento, óbito) são averbadas eletronicamente de forma centralizada neste registro, gerando certidões digitais com Código Seguro de Verificação (CSV).",
+          "relevance": "Extrema"
+        },
+        {
+          "title": "A Audiência Reservada de Casamento",
+          "content": "Para combater os casamentos simulados ou de conveniência (fraudes para fins de imigração ou nacionalidade), o Encarregado do Registro Civil Consular realiza entrevistas separadas e secretas (audiencia reservada). O casal deve responder perguntas detalhadas e coincidentes sobre sua convivência e história comum. Discrepâncias graves resultam no indeferimento definitivo do registro de casamento no consulado.",
+          "relevance": "Alta"
+        }
+      ],
+      "tipsEs": [
+        {
+          "title": "El Fin del Libro de Familia en el DICIREG",
+          "content": "Súper importante para exámenes: La Ley 20/2011 del Registro Civil eliminó el tradicional documento físico del 'Libro de Familia'. Ahora, cada ciudadano recibe al nacer un 'Registro Individual' electrónico único con un código personal. Las actualizaciones civiles (matrimonio, defunción) se anotan electrónicamente de forma centralizada en este registro, generando certificaciones digitales con Código Seguro de Verificación (CSV).",
+          "relevance": "Extrema"
+        },
+        {
+          "title": "La Audiencia Reservada de Matrimonio",
+          "content": "Para combatir los matrimonios simulados o de conveniencia, el Encargado del Registro Civil Consular realiza entrevistas separadas y secretas (audiencia reservada). La pareja debe responder preguntas detalladas y coincidentes sobre su convivencia e historia común. Discrepancias graves resultan en la denegación definitiva del registro.",
+          "relevance": "Alta"
+        }
+      ],
+      "questions": [
+        {
+          "id": "r1",
+          "questionPt": "Sob a égide da moderna Lei 20/2011 do Registro Civil espanhol e o sistema DICIREG, qual documento físico tradicional foi extinto e substituído pelo Registro Individual eletrônico único?",
+          "questionEs": "Bajo el marco de la moderna Ley 20/2011 del Registro Civil español y el sistema DICIREG, ¿qué documento físico tradicional fue extinguido y sustituido por el Registro Individual electrónico único?",
+          "optionsPt": [
+            "A Certidão Literal de Nascimento em papel timbrado.",
+            "O Livro de Família (Libro de Familia) físico.",
+            "O Livro Consular de Inscrição Eleitoral Absoluta.",
+            "O Documento Nacional de Identidade (DNI) consular."
+          ],
+          "optionsEs": [
+            "La Certificación Literal de Nacimiento en papel timbrado.",
+            "El Libro de Familia físico.",
+            "El Libro Consular de Inscripción Electoral Absoluta.",
+            "El Documento Nacional de Identidad (DNI) consular."
+          ],
+          "correctIndex": 1,
+          "explanationPt": "A Lei 20/2011 do Registro Civil desenhou um modelo digital centralizado baseado no registro individual eletrônico associado a um CSV, eliminando a expedição física do Livro de Família em papel que existia desde a lei anterior de 1957.",
+          "explanationEs": "La Ley 20/2011 del Registro Civil diseñó un modelo digital centralizado basado en el registro individual electrónico asociado a un CSV, eliminando la expedición física del Libro de Familia de papel que existía desde la ley anterior de 1957.",
+          "category": "registro_civil"
+        }
+      ]
+    },
+    {
+      "id": "pasaportes",
+      "namePt": "Passaporte e Inscrição Consular (Pasaportes)",
+      "nameEs": "Pasaporte e Inscripción Consular",
+      "icon": "Compass",
+      "summaryPt": "O passaporte espanhol é o documento público pessoal, individual e intransferível que atesta, fora da Espanha, a nacionalidade espanhola e a identidade do titular. Sua emissão é regulada pelo Real Decreto 896/2003, de 11 de julho. Para ter o direito de solicitar e renovar o passaporte no exterior, o cidadão espanhol deve cumprir a obrigação administrativa de estar inscrito no Registro de Matrícula Consular correspondente à circunscrição consular do seu domicílio, conforme estabelecido pelo Real Decreto 3425/2000. Esta inscrição consular (Alta) divide-se estritamente entre Residentes e Não Residentes, sendo pré-requisito mandatório e tendo repercussões fiscais, cíveis e eleitorais.",
+      "summaryEs": "El pasaporte español es el documento público personal, individual e intransferible que acredita, fuera de España, la nacionalidad española y la identidad de su titular. Su expedición está regulada por el Real Decreto 896/2003, de 11 de julio. Para tener derecho a solicitar o renovar el pasaporte en el extranjero, el ciudadano español debe cumplir con la obligación administrativa de estar inscrito en el Registro de Matrícula Consular correspondiente al domicilio de su residencia, según establece el Real Decreto 3425/2000. Esta inscripción consular (Alta) se divide estrictamente entre Residentes y No Residentes, siendo un prerrequisito obligatorio con repercusiones fiscales, civiles y electorales.",
+      "routinesPt": [
+        {
+          "title": "Registro de Matrícula Consular - Alta como Residente (Real Decreto 3425/2000)",
+          "desc": "Inscrição oficial obrigatória para todos os cidadãos espanhóis que estabeleçam a sua residência habitual no Brasil por período superior a 1 ano.",
+          "steps": [
+            "Acessar o portal eletrônico do consulado, fazer download e preencher sem rasuras a declaração formal de inscrição consular de residente.",
+            "Apresentar comprovante original de residência na jurisdição correspondente (contas de consumo, etc.) e cópia legível de documento de identificação com foto recente.",
+            "Apresentar visto brasileiro permanente ativo, cédula de identidade estrangeira (RNE) ou documento brasileiro idôneo que ateste a residência legal do requerente.",
+            "Fornecer uma fotografia recente, colorida, tamanho 3x4 com fundo estritamente branco, de frente e sem adornos de qualquer espécie.",
+            "Inclusão automática e irrevogável do requerente no PERE (Padrón de Españoles Residentes en el Extranjero) e no CERA (Censo Electoral de Residentes Ausentes), habilitando o voto eleitoral nas eleições legislativas e do parlamento europeu na Espanha a partir do exterior."
+          ],
+          "timeline": "A inscrição do Alta Consular é realizada imediatamente no ato presencial do atendimento e é inteiramente gratuita.",
+          "legalBasis": "Real Decreto 3425/2000, de 15 de dezembro (Inscrição no Registro de Matrícula Consular).",
+          "examNotes": "Pegadinha Comum de Concurso: o Alta Consular como Residente no exterior implica na perda automática do padrón municipal ativo na Espanha (residência civil em solo espanhol), o que pode ter reflexos significativos na residência tributária e fiscal."
+        },
+        {
+          "title": "Expedição e Renovação de Passaporte (Real Decreto 896/2003)",
+          "desc": "Trâmite para emissão de novo passaporte biométrico espanhol devido a vencimento, roubo, perda ou falta de páginas livres.",
+          "steps": [
+            "Acessar o portal do consulado correspondente e efetuar o agendamento eletrônico obrigatório específico para a seção de 'Pasaportes'.",
+            "Comparecer pessoalmente ao consulado no dia agendado (exigência indispensável para a coleta de impressões digitais digitais e assinatura eletrônica do portador).",
+            "Apresentar o passaporte espanhol original anterior e fotocópia integral da folha de identificação contendo a foto.",
+            "No caso de perda ou furto do passaporte anterior, preencher presencialmente o termo de declaração de extravio acompanhado de boletim de ocorrência de autoridade policial brasileira.",
+            "Apresentação obrigatória de certidão literal de nascimento espanhola emitida nos últimos 6 meses pelo Registro Civil espanhol competente (necessário apenas para a primeira via ou se expirado há mais de 3 anos).",
+            "No caso de menores de idade, colher a assinatura presencial do formulário de consentimento expresso por ambos os genitores munidos de seus respectivos passaportes vigentes."
+          ],
+          "timeline": "Os passaportes espanhóis de alta segurança são fabricados centralizadamente pela Fábrica Nacional de Moneda y Timbre em Madri e remetidos via correio diplomático oficial para o Brasil, demorando entre 2 a 4 semanas para estarem disponíveis para retirada.",
+          "legalBasis": "Real Decreto 896/2003, de 11 de julho, que regula a expedição do passaporte espanhol.",
+          "examNotes": "Foco no Exame: memorize com precisão os prazos legais de validade do passaporte: 2 anos para menores de 5 anos; 5 anos para pessoas de 5 a 30 anos incompletos; e 10 anos para cidadãos maiores de 30 anos de idade completos."
+        },
+        {
+          "title": "Expedição de Salvoconduto (Documento de Viagem Provisório)",
+          "desc": "Documento excepcional de viagem emitido com urgência em casos de perda, furto ou vencimento do passaporte, com a finalidade exclusiva de permitir o retorno direto do cidadão à Espanha.",
+          "steps": [
+            "Comparecer emergencialmente em horário de atendimento especial portando prova inequívoca do extravio do documento de viagem.",
+            "Apresentação física de passagem aérea emitida com data próxima e itinerário direto em direção à Espanha, ou com escalas estritamente técnicas.",
+            "Preenchimento e assinatura do formulário oficial de emissão emergencial de Salvoconduto.",
+            "Apresentação de cópia do boletim de ocorrência policial de roubo ou perda ou cópias de documentos de identificação adicionais."
+          ],
+          "timeline": "Expedido de forma imediata e gratuita no dia do atendimento de emergência consular, possuindo validade estritamente restrita à duração da viagem direta de volta para a Espanha.",
+          "legalBasis": "Real Decreto 116/2013, de 15 de fevereiro, que regula a expedição do salvo-conduto.",
+          "examNotes": "Foco no Exame: o Salvoconduto é um documento de trânsito provisório univalente. Uma vez que o cidadão pisa em solo nacional espanhol, o documento perde a validade automaticamente, não sendo útil para reingresso ao Brasil."
+        }
+      ],
+      "routinesEs": [
+        {
+          "title": "Registro de Matrícula Consular - Alta como Residente (Real Decreto 3425/2000)",
+          "desc": "Inscripción oficial obligatoria para todos los ciudadanos españoles que establezcan su residencia habitual en Brasil por un periodo superior a 1 año.",
+          "steps": [
+            "Acceder a la sede electrónica del consulado, descargar y cumplimentar la declaración de inscripción consular de residente.",
+            "Aportar justificante de domicilio real en la demarcación consular y copia de documento brasileño de identidad.",
+            "Aportar visado de permanencia en Brasil o tarjeta de residente brasileña para los nacidos fuera.",
+            "Entrega de una fotografía color de 3x4 de frente con fondo blanco.",
+            "Inclusión automática en el PERE y en el Censo Electoral de Residentes Ausentes (CERA) para el ejercicio del voto desde el extranjero."
+          ],
+          "timeline": "La inscripción se procesa inmediatamente y de forma totalmente gratuita.",
+          "legalBasis": "Real Decreto 3425/2000, de 15 de diciembre.",
+          "examNotes": "El alta consular como residente en el extranjero extingue de oficio el padrón municipal anterior en España, lo cual altera el domicilio fiscal y tributario."
+        },
+        {
+          "title": "Expedición y Renovación de Pasaporte (Real Decreto 896/2003)",
+          "desc": "Trámite para la expedición de un nuevo pasaporte biométrico español por caducidad, robo, pérdida o falta de páginas libres.",
+          "steps": [
+            "Efectuar la cita previa electrónica en la aplicación oficial del consulado para la sección de 'Pasaportes'.",
+            "Comparecer personalmente para la captura de huellas dactilares y firma biométrica del pasaporte.",
+            "Aportar el pasaporte anterior y copia. Si se trata de pérdida, cumplimentar declaración correspondiente con justificante policial.",
+            "Presentar partida literal de nacimiento española de origen expedida hace menos de 6 meses si es primera expedición o caducado hace más de 3 años.",
+            "Consentimiento expreso de ambos progenitores firmado presencialmente ante el funcionario consular para los menores de edad."
+          ],
+          "timeline": "El pasaporte se imprime centralizadamente en la Fábrica de Moneda y Timbre en Madrid y se remite por valija diplomática en un plazo de 2 a 4 semanas.",
+          "legalBasis": "Real Decreto 896/2003, de 11 de julio.",
+          "examNotes": "Muy preguntado: las valideces son de 2 años (menores de 5 años); 5 años (entre 5 y 30 años) y 10 años (mayores de 30 años)."
+        },
+        {
+          "title": "Expedición de Salvoconducto (Documento de Viaje Provisional)",
+          "desc": "Documento excepcional de viaje expedido de urgencia en casos de pérdida, robo o caducidad del pasaporte, con el fin exclusivo de permitir el retorno directo del ciudadano a España.",
+          "steps": [
+            "Comparecer con carácter de urgencia presentando denuncia del robo o pérdida del pasaporte.",
+            "Aportar pasajes de avión emitidos para un trayecto inminente y directo con destino final a territorio español.",
+            "Entrega de dos fotografías color 3x4 de frente con fondo blanco."
+          ],
+          "timeline": "Expedido de manera gratuita e inmediata en el mismo día, con validez exclusiva para el viaje de regreso directo a España.",
+          "legalBasis": "Real Decreto 116/2013, de 15 de febrero.",
+          "examNotes": "El Salvoconducto es un documento provisional univalente que queda invalidado automáticamente en cuanto el ciudadano ingresa a territorio español."
+        }
+      ],
+      "tipsPt": [
+        {
+          "title": "Prazos de Validade do Passaporte Espanhol",
+          "content": "Muito cobrado em provas: A validade do passaporte espanhol de alta segurança é determinada pela idade do titular no momento do deferimento (Real Decreto 896/2003, Artigo 5): 1) Menores de 5 anos de idade: validade máxima de 2 anos. 2) Maiores de 5 anos e menores de 30 anos de idade: validade máxima de 5 anos. 3) Cidadãos com 30 anos de idade ou mais completos: validade máxima de 10 anos.",
+          "relevance": "Extrema"
+        },
+        {
+          "title": "Inscrição como Não Residente (Alta de No Residente)",
+          "content": "Para estadias temporárias no exterior (turismo, intercâmbios ou estágios de até 1 ano), o espanhol deve inscrever-se como 'Não Residente'. Esta modalidade não altera o seu domicílio eleitoral na Espanha (conserva o padrón municipal ativo na Espanha), permitindo que ele continue votando de forma ordinária em sua cidade espanhola e não o transfere para o CERA/PERE.",
+          "relevance": "Alta"
+        },
+        {
+          "title": "Perda do DNI no exterior",
+          "content": "O DNI (Documento Nacional de Identidad) eletrônico espanhol é de competência exclusiva da Polícia Nacional na Espanha. Consulados espanhóis não possuem infraestrutura técnica e de segurança para emitir ou renovar o DNI físico. Se um espanhol perder seu DNI no Brasil, o consulado poderá apenas renovar ou emitir o seu Passaporte Consular.",
+          "relevance": "Média"
+        }
+      ],
+      "tipsEs": [
+        {
+          "title": "Plazos de Validez del Pasaporte Español",
+          "content": "Muy preguntado en exámenes: La validez del pasaporte español de alta seguridad está determinada por la edad del titular al momento de la expedición (Real Decreto 896/2003, Artículo 5): 1) Menores de 5 años: validez de 2 años. 2) Mayores de 5 años y menores de 30 años: validez de 5 años. 3) Ciudadanos con 30 años o más completos: validez de 10 años.",
+          "relevance": "Extrema"
+        },
+        {
+          "title": "Inscripción como No Residente (Alta de No Residente)",
+          "content": "Para estancias temporales en el extranjero (turismo, intercambios o contratos de menos de 1 año), el español debe inscribirse como 'No Residente'. Esta modalidad no altera su domicilio electoral en España (mantiene el padrón municipal en España), permitiendo seguir votando en su municipio español y sin transferirlo al CERA/PERE.",
+          "relevance": "Alta"
+        },
+        {
+          "title": "Pérdida del DNI en el extranjero",
+          "content": "El DNI (Documento Nacional de Identidad) es competencia exclusiva de la Policía Nacional en España. Las oficinas consulares carecen de la infraestructura técnica y de seguridad para expedir o renovar el DNI físico. Si un español pierde su DNI en Brasil, el consulado solo podrá renovar o expedir su Pasaporte Consular.",
+          "relevance": "Media"
+        }
+      ],
+      "questions": [
+        {
+          "id": "p1",
+          "questionPt": "De acordo com o Real Decreto 896/2003, qual é o prazo máximo de validade de um passaporte espanhol concedido a um titular de nacionalidade espanhola que tenha 35 anos de idade na data da expedição?",
+          "questionEs": "De acuerdo con el Real Decreto 896/2003, ¿cuál es el plazo máximo de validez de un pasaporte español concedido a un titular de nacionalidad española que tenga 35 años de edad en la fecha de la expedición?",
+          "optionsPt": [
+            "5 anos.",
+            "10 anos.",
+            "Validade permanente.",
+            "2 anos."
+          ],
+          "optionsEs": [
+            "5 años.",
+            "10 años.",
+            "Validez permanente.",
+            "2 años."
+          ],
+          "correctIndex": 1,
+          "explanationPt": "O Artigo 5 do Real Decreto 896/2003 estabelece que o passaporte espanhol terá validade de 10 anos quando o titular tiver completado os 30 anos de idade no momento da expedição do documento de viagem.",
+          "explanationEs": "El Artículo 5 del Real Decreto 896/2003 establece que el pasaporte español tendrá validez de 10 años cuando el titular haya cumplido los 30 años de edad en el momento de la expedición del documento de viaje.",
+          "category": "pasaportes"
+        },
+        {
+          "id": "p2",
+          "questionPt": "Se um cidadão espanhol viaja temporariamente para o Brasil para realizar um intercâmbio acadêmico com duração prevista de 8 meses, qual tipo de inscrição consular ele deve realizar para não perder seu domicílio cível e eleitoral ativo na Espanha?",
+          "questionEs": "Si un ciudadano español viaja temporalmente a Brasil para realizar un intercambio académico con una duración prevista de 8 meses, ¿qué tipo de inscripción consular debe realizar para no perder su domicilio civil y electoral activo en España?",
+          "optionsPt": [
+            "Alta de Residente Consular Permanente.",
+            "Inscrição de Matrícula Consular como Não Residente.",
+            "Inscrição de Matrícula Especial de Estudante da Diáspora.",
+            "Está totalmente dispensado de qualquer registro ou comunicação consular."
+          ],
+          "optionsEs": [
+            "Alta de Residente Consular Permanente.",
+            "Inscripción de Matrícula Consular como No Residente.",
+            "Inscripción de Matrícula Especial de Estudiante de la Diáspora.",
+            "Está totalmente dispensado de cualquier registro o comunicación consular."
+          ],
+          "correctIndex": 1,
+          "explanationPt": "O Real Decreto 3425/2000 regula que as pessoas que se encontrem temporariamente no estrangeiro sem intenção de fixar lá a sua residência habitual devem inscrever-se como 'Não Residentes' para conservar os seus direitos eleitorais ordinários associados ao seu município de origem na Espanha.",
+          "explanationEs": "El Real Decreto 3425/2000 regula que las personas que se encuentren temporalmente en el extranjero sin intención de fijar allí su residencia habitual deben inscribirse como 'No Residentes' para conservar sus derechos electorales ordinarios de origen en España.",
+          "category": "pasaportes"
+        }
+      ]
+    },
+    {
+      "id": "asistencia_consular",
+      "namePt": "Assistência e Proteção Consular (Detidos e Presos)",
+      "nameEs": "Asistencia y Protección Consular (Detenidos)",
+      "icon": "Shield",
+      "summaryPt": "A assistência consular a cidadãos espanhóis detidos ou presos no exterior é um dos pilares mais importantes da proteção consular. É regulamentada pela Convenção de Viena sobre Relações Consulares de 1963 (especialmente o Artigo 36) e pelas diretrizes do Ministério de Assuntos Exteriores, União Europeia e Cooperação (MAEC). O consulado atua como garante dos direitos fundamentais do detido, assegurando tratamento digno, acesso à defesa jurídica, visitas periódicas de funcionários consulares e comunicação célere com familiares, sob limites legais rígidos: o consulado não pode atuar como advogado de defesa, pagar fianças ou intervir na soberania do Estado receptor.",
+      "summaryEs": "La asistencia consular a ciudadanos españoles detenidos o presos en el extranjero es uno de los pilares más importantes de la protección consular. Está regulada por el Convenio de Viena sobre Relaciones Consulares de 1963 (especialmente el Artículo 36) y por las directrices del Ministerio de Asuntos Exteriores, Unión Europea y Cooperación (MAEC). El consulado actúa como garante de los derechos fundamentales del detenido, asegurando trato digno, acceso a defensa jurídica, visitas periódicas de funcionarios consulares y comunicación rápida con familiares, bajo límites legales rígidos: el consulado no puede actuar como abogado de defensa, pagar fianzas o intervenir en la soberanía del Estado receptor.",
+      "routinesPt": [
+        {
+          "title": "Notificação Consular de Prisão (Artigo 36 da Convenção de Viena)",
+          "desc": "Procedimento imediato após a detenção de um cidadão espanhol pelas autoridades locais, exigindo a comunicação formal ao consulado e o direito de comunicação do detido.",
+          "steps": [
+            "A autoridade policial ou judicial local deve informar imediatamente o detido espanhol sobre o seu direito de que o consulado seja notificado de sua prisão.",
+            "Caso o cidadão espanhol solicite, a autoridade deve transmitir sem demora a notificação de detenção ao Consulado Geral da Espanha.",
+            "O consulado registra os dados do detido e abre um expediente confidencial de proteção consular.",
+            "Envio de uma comunicação inicial de direitos ao detido, informando os limites e o escopo da assistência consular."
+          ],
+          "timeline": "A notificação deve ocorrer sem demora injustificada pelas autoridades locais. A primeira visita consular de acompanhamento é agendada em caráter prioritário após a confirmação da prisão.",
+          "legalBasis": "Artigo 36 do Convenção de Viena sobre Relações Consulares de 1963; Lei 2/2014 da Ação e do Serviço do Estado no Exterior.",
+          "examNotes": "Muito cobrado em provas: O Artigo 36 estabelece três direitos essenciais: o direito à informação sobre a assistência consular, o direito de comunicação livre com o consulado e o direito a visitas de funcionários consulares."
+        },
+        {
+          "title": "Visitas e Acompanhamento de Presos no Exterior",
+          "desc": "Rotina periódica de visitas de funcionários consulares aos centros penitenciários locais para verificar as condições de detenção e integridade física dos espanhóis presos.",
+          "steps": [
+            "Solicitação formal de autorização de visita penitenciária junto ao órgão prisional do Estado receptor.",
+            "Realização de entrevista individual e presencial com o detido na prisão, em caráter privado e sem escuta das autoridades locais.",
+            "Verificação de condições de saúde, higiene, alimentação e eventual solicitação de assistência médica se houver maus-tratos ou negligência.",
+            "Entrega, quando aplicável e autorizado por lei, de uma ajuda econômica de subsistência consular mensal regulamentada pelo MAEC para presos sem recursos."
+          ],
+          "timeline": "As visitas consulares ocorrem de forma periódica, normalmente com frequência trimestral ou semestral, ou imediatamente se houver denúncia de violação de direitos.",
+          "legalBasis": "Instruções Consulares do Ministério de Assuntos Exteriores (MAEC); Convenio de Viena de 1963.",
+          "examNotes": "Exame: A ajuda econômica de subsistência é um auxílio estritamente humanitário concedido pelo consulado sob regras rígidas de teto orçamentário. O consulado NÃO pode pagar fianças, multas judiciais ou honorários de advogados privados."
+        }
+      ],
+      "routinesEs": [
+        {
+          "title": "Notificación Consular de Detención (Artículo 36 del Convenio de Viena)",
+          "desc": "Procedimiento inmediato tras la detención de un ciudadano español por las autoridades locales, exigiendo la comunicación formal al consulado y el derecho de comunicación del detenido.",
+          "steps": [
+            "La autoridad policial o judicial local debe informar de inmediato al detenido español sobre su derecho a que el consulado sea notificado de su arresto.",
+            "Si el ciudadano español lo solicita, la autoridad debe transmitir sin demora la notificación de detención al Consulado General de España.",
+            "El consulado registra los datos del detenido y abre un expediente confidencial de protección consular.",
+            "Envío de una comunicación inicial de derechos al detenido, informando sobre los límites y el alcance de la asistencia consular."
+          ],
+          "timeline": "La notificación debe realizarse sin demora injustificada. La primera visita consular de seguimiento se programa con carácter prioritario tras la confirmación.",
+          "legalBasis": "Artículo 36 del Convenio de Viena sobre Relaciones Consulares de 1963; Ley 2/2014 de la Acción y del Servicio del Exterior.",
+          "examNotes": "Muy preguntado en exámenes: El Artículo 36 establece tres derechos esenciales: derecho a la información sobre la asistencia consular, derecho de comunicación libre con el consulado y derecho a visitas consulares."
+        },
+        {
+          "title": "Visitas y Seguimiento de Presos en el Extranjero",
+          "desc": "Rutina periódica de visitas de funcionarios consulares a centros penitenciarios locales para verificar las condiciones de detención e integridad física de los españoles presos.",
+          "steps": [
+            "Solicitud formal de autorización de visita penitenciaria ante el órgano de administración de prisiones del Estado receptor.",
+            "Realización de entrevista individual y presencial con el detenido en la prisión, de forma privada y sin escucha de las autoridades locales.",
+            "Verificación de condiciones de salud, higiene, alimentación y solicitud de asistencia médica ante cualquier maltrato o negligencia.",
+            "Entrega, cuando corresponda y esté autorizado por ley, de una ayuda económica de subsistencia consular mensual regulada por el MAEC para presos sin recursos."
+          ],
+          "timeline": "Las visitas consulares se realizan periódicamente, usualmente trimestral o semestral, o inmediatamente si hay denuncias de violación de derechos.",
+          "legalBasis": "Instrucciones Consulares del Ministerio de Asuntos Exteriores (MAEC); Convenio de Viena de 1963.",
+          "examNotes": "Examen: La ayuda económica de subsistencia es un auxilio estrictamente humanitario concedido por el consulado bajo estrictos límites de tope de presupuesto. El consulado NO puede pagar fianzas, multas judiciales o abogados privados."
+        }
+      ],
+      "tipsPt": [
+        {
+          "title": "Limites Estritos da Proteção Consular com Presos",
+          "content": "Extremamente cobrado em exames de agente consular: O consulado NÃO pode exercer funções de representação em juízo (atuação como advogado), não pode intervir nos processos judiciais locais violando a soberania do Estado receptor, e não pode arcar com despesas de fiança, multas, custas processuais ou serviços jurídicos particulares. A assistência visa unicamente garantir que o cidadão espanhol tenha os mesmos direitos processuais que um cidadão local e que sua integridade seja preservada.",
+          "relevance": "Extrema"
+        },
+        {
+          "title": "A Transferência de Pessoas Condenadas",
+          "content": "Quando um cidadão espanhol é condenado em definitivo no exterior, ele pode solicitar a transferência para cumprir o restante da pena na Espanha. Isso é regulado por tratados bilaterais ou pelo Convênio de Estrasburgo sobre Transferência de Pessoas Condenadas. O papel do consulado é instruir o processo, recolher o consentimento do preso e encaminhar a solicitação ao Ministério da Justiça da Espanha, que decidirá junto com o Estado de condenação.",
+          "relevance": "Alta"
+        }
+      ],
+      "tipsEs": [
+        {
+          "title": "Límites Estrictos de la Protección Consular con Presos",
+          "content": "Extremadamente preguntado en exámenes de agente consular: El consulado NO puede ejercer funciones de representación en juicio (abogacía), no puede intervenir en procesos judiciales locales violando la soberanía del Estado receptor, y no puede pagar gastos de fianza, multas, costas procesales o servicios jurídicos privados. La asistencia busca asegurar que el ciudadano tenga los mismos derechos procesales que un local y que su integridad sea preservada.",
+          "relevance": "Extrema"
+        },
+        {
+          "title": "La Transferencia de Personas Condenadas",
+          "content": "Cuando un ciudadano español es condenado definitivamente en el extranjero, puede solicitar el traslado para cumplir el resto de la pena en España. Esto está regulado por tratados bilaterales o por el Convenio de Estrasburgo sobre el Traslado de Personas Condenadas. El papel del consulado es instruir el expediente, recabar el consentimiento del reo y remitir la solicitud al Ministerio de Justicia de España.",
+          "relevance": "Alta"
+        }
+      ],
+      "questions": [
+        {
+          "id": "ac1",
+          "questionPt": "Qual dos seguintes atos representa uma competência legal e obrigatória do consulado espanhol em relação a um cidadão de nacionalidade espanhola preso no exterior?",
+          "questionEs": "¿Cuál de los siguientes actos representa una competencia legal y obligatoria del consulado español en relación a un ciudadano de nacionalidad española preso en el extranjero?",
+          "optionsPt": [
+            "Contratar e pagar um advogado de defesa privado com fundos do orçamento consular.",
+            "Prestar assistência humanitária, realizar visitas periódicas e velar pela integridade física e pelos direitos de defesa processual.",
+            "Pagar o valor da fiança determinado pelo juiz local para obter a liberdade provisória do cidadão.",
+            "Intervir diretamente perante as autoridades judiciais locais para anular sentenças que considere desproporcionais."
+          ],
+          "optionsEs": [
+            "Contratar y pagar un abogado de defensa privado con fondos del presupuesto consular.",
+            "Prestar asistencia humanitaria, realizar visitas periódicas y velar por la integridad física y por los derechos de defensa procesal.",
+            "Pagar el importe de la fianza fijado por el juez local para obtener la libertad provisional del ciudadano.",
+            "Intervenir directamente ante las autoridades judiciales locales para anular sentencias que considere desproporcionadas."
+          ],
+          "correctIndex": 1,
+          "explanationPt": "Conforme a Convenção de Viena de 1963 e as instruções de proteção consular, as funções consulares limitam-se a prestar assistência humanitária, garantir o direito de defesa equiparável ao dos locais, e visitar o preso para zelar pela sua saúde e dignidade. O consulado é expressamente proibido de atuar como advogado, de pagar fianças ou despesas particulares, ou de intervir no sistema judicial local.",
+          "explanationEs": "Conforme al Convenio de Viena de 1963 y las instrucciones de protección consular, las funciones consulares se limitan a prestar asistencia humanitaria, garantizar el derecho a una defensa equiparable a la de los nacionales locales y visitar al reo para velar por su salud y dignidad. El consulado tiene expresamente prohibido actuar como abogado, pagar fianzas o gastos privados, o interferir en la justicia local.",
+          "category": "asistencia_consular"
+        },
+        {
+          "id": "ac2",
+          "questionPt": "Qual tratado internacional multilateral constitui a principal base jurídica que garante ao cidadão espanhol detido em um país estrangeiro o direito de contatar seu consulado e de receber visitas consulares?",
+          "questionEs": "¿Qué tratado internacional multilateral constituye la principal base jurídica que garantiza al ciudadano español detenido en un país extranjero el derecho de contactar con su consulado y de recibir visitas consulares?",
+          "optionsPt": [
+            "A Convenção de Genebra sobre o Estatuto dos Refugiados de 1951.",
+            "O Tratado da União Europeia (Maastricht) de 1992.",
+            "A Convenção de Viena sobre Relações Consulares de 1963 (especialmente seu Artigo 36).",
+            "O Convênio Europeu de Extradição de 1957."
+          ],
+          "optionsEs": [
+            "La Convención de Ginebra sobre el Estatuto de los Refugiados de 1951.",
+            "El Tratado de la Unión Europea (Maastricht) de 1992.",
+            "El Convenio de Viena sobre Relaciones Consulares de 1963 (especialmente su Artículo 36).",
+            "El Convenio Europeo de Extradición de 1957."
+          ],
+          "correctIndex": 2,
+          "explanationPt": "O Artigo 36 da Convenção de Viena sobre Relações Consulares de 1963 é a norma internacional de referência que obriga o Estado receptor a informar o detido estrangeiro dos seus direitos de comunicação com o seu consulado, bem como a permitir e facilitar o acesso e visitas das autoridades consulares.",
+          "explanationEs": "El Artículo 36 del Convenio de Viena sobre Relaciones Consulares de 1963 es la norma internacional de referencia que obliga al Estado receptor a informar al detenido extranjero de sus derechos de comunicación con su consulado, así como a permitir y facilitar el acceso y visitas de las autoridades consulares.",
+          "category": "asistencia_consular"
+        }
+      ]
+    }
+  ],
+  "lastUpdated": "2026-06-28T14:35:54.000Z",
+  "sources": [
+    {
+      "title": "Ministerio de Asuntos Exteriores, Unión Europea y Cooperación de España",
+      "url": "https://www.exteriores.gob.es/"
+    },
+    {
+      "title": "Portal de Servicios Consulares de España (MAEC)",
+      "url": "https://www.exteriores.gob.es/Consulados/saopaulo/es/ServiciosConsulares/Paginas/index.aspx"
+    },
+    {
+      "title": "Boletín Oficial del Estado (BOE) - Código Civil Español",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1889-4763"
+    }
+  ]
+}
