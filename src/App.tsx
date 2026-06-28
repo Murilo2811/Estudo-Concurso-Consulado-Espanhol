@@ -35,6 +35,7 @@ import {
 } from "lucide-react";
 import { motion, AnimatePresence } from "motion/react";
 import { ConsularArea, DatabaseSchema, Question, UserProgress } from "./types";
+import { shuffleArray } from "./lib/shuffle";
 
 // Dynamic icon resolver helper
 export function getAreaIcon(iconName: string, className: string = "w-5 h-5") {
@@ -410,7 +411,7 @@ export default function App() {
     }
 
     // Shuffle questions
-    const shuffled = questions.sort(() => 0.5 - Math.random());
+    const shuffled = shuffleArray(questions);
     setQuizQuestions(shuffled);
     setCurrentQuestionIndex(0);
     setSelectedOptionIndex(null);
@@ -527,7 +528,7 @@ export default function App() {
       const newHistoryItem = {
         date: new Date().toLocaleDateString(language === "es" ? "es-ES" : "pt-BR", { hour: "2-digit", minute: "2-digit" }),
         category: categoryName,
-        score: quizScore + (selectedOptionIndex === quizQuestions[currentQuestionIndex].correctIndex ? 1 : 0),
+        score: quizScore,
         total: quizQuestions.length
       };
 
