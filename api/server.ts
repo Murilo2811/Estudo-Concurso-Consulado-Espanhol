@@ -8,9 +8,9 @@ import fs from "fs/promises";
 import path from "path";
 import dotenv from "dotenv";
 import { Type } from "@google/genai";
-import { generateContent } from "./llm";
-import { validateString, validateEnum, AREA_ID_MAX, SEARCH_MAX } from "./validation";
-import { markFallback } from "./server-utils";
+import { generateContent } from "../llm";
+import { validateString, validateEnum, AREA_ID_MAX, SEARCH_MAX } from "../validation";
+import { markFallback } from "../server-utils";
 
 dotenv.config();
 
