@@ -11,6 +11,7 @@ import { createServer as createViteServer } from "vite";
 import { Type } from "@google/genai";
 import { generateContent } from "./llm";
 import { validateString, validateEnum, AREA_ID_MAX, SEARCH_MAX } from "./validation";
+import { markFallback } from "./server-utils";
 
 dotenv.config();
 
@@ -141,6 +142,7 @@ app.post("/api/scrape", async (req, res) => {
     console.log(`Running Google Search Grounding for ${area.id}...`);
     let parsedData: any;
     let groundingSources: Array<{ title: string; url: string }> = [];
+    let usedFallback = false;
 
     try {
       const aiResponse = await generateContent(queryPrompt, {
@@ -164,8 +166,15 @@ app.post("/api/scrape", async (req, res) => {
         }
       }
     } catch (apiError: any) {
-      console.warn("Gemini API call failed (quota limit or error). Activating local consular scraper intelligence fallback.", apiError.message);
-      
+      usedFallback = true;
+      console.warn(JSON.stringify({
+        event: "ai_fallback_activated",
+        endpoint: "/api/scrape",
+        provider: process.env.LLM_PROVIDER || "gemini",
+        model: process.env.LLM_MODEL || "gemini-3.5-flash",
+        errorMessage: apiError.message,
+      }));
+
       // Fallback high-quality data generator based on areaId
       groundingSources = [
         {
@@ -470,12 +479,14 @@ app.post("/api/scrape", async (req, res) => {
     db.lastUpdated = new Date().toISOString();
     await writeDatabase(db);
 
-    res.json({
-      success: true,
+    const scrapePayload = {
+      success: true as const,
       updatedArea: area,
       scrapedSources: groundingSources,
       message: "Scraping realizado com sucesso e banco de dados atualizado!"
-    });
+    };
+
+    res.json(usedFallback ? markFallback(scrapePayload, "ai_error") : scrapePayload);
 
   } catch (error: any) {
     console.error("Scraping error:", error);
@@ -534,6 +545,7 @@ app.post("/api/generate-question", async (req, res) => {
     };
 
     let parsedQuestion: any;
+    let usedFallback = false;
 
     try {
       const aiResponse = await generateContent(prompt, {
@@ -543,7 +555,14 @@ app.post("/api/generate-question", async (req, res) => {
 
       parsedQuestion = JSON.parse(aiResponse.text || "{}");
     } catch (apiError: any) {
-      console.warn("Gemini API call failed for generate-question. Activating local question-generation fallback.", apiError.message);
+      usedFallback = true;
+      console.warn(JSON.stringify({
+        event: "ai_fallback_activated",
+        endpoint: "/api/generate-question",
+        provider: process.env.LLM_PROVIDER || "gemini",
+        model: process.env.LLM_MODEL || "gemini-3.5-flash",
+        errorMessage: apiError.message,
+      }));
       
       if (areaId === "visados") {
         parsedQuestion = {
@@ -630,13 +649,13 @@ app.post("/api/generate-question", async (req, res) => {
 
     const uniqueId = `ai_dynamic_${areaId}_${Date.now()}`;
 
-    const formattedQuestion = {
+    const questionPayload = {
       id: uniqueId,
       ...parsedQuestion,
       category: areaId
     };
 
-    res.json(formattedQuestion);
+    res.json(usedFallback ? markFallback(questionPayload, "ai_error") : questionPayload);
 
   } catch (error: any) {
     console.error("Generate question error:", error);
@@ -718,7 +737,13 @@ app.post("/api/agent-search", async (req, res) => {
     });
 
   } catch (error: any) {
-    console.warn("[Agent Search] Chamada da API do Gemini falhou ou atingiu quota. Ativando fallback inteligente local para a busca:", query, error.message);
+    console.warn(JSON.stringify({
+      event: "ai_fallback_activated",
+      endpoint: "/api/agent-search",
+      provider: process.env.LLM_PROVIDER || "gemini",
+      model: process.env.LLM_MODEL || "gemini-3.5-flash",
+      errorMessage: error.message,
+    }));
 
     // Fallback inteligente baseado em correspondência de termos (keyword matching)
     let fallbackData = {
@@ -843,20 +868,23 @@ app.post("/api/agent-search", async (req, res) => {
       };
     }
 
-    res.json({
-      success: true,
-      data: fallbackData,
-      sources: [
-        {
-          title: "Portal de Serviços Consulares da Espanha no Brasil",
-          url: "https://www.exteriores.gob.es/Consulados/saopaulo/pt/ServiciosConsulares/Paginas/index.aspx"
-        },
-        {
-          title: "Ministerio de Asuntos Exteriores, Unión Europea y Cooperación",
-          url: "https://www.exteriores.gob.es"
-        }
-      ]
-    });
+    res.json(markFallback(
+      {
+        success: true as const,
+        data: fallbackData,
+        sources: [
+          {
+            title: "Portal de Serviços Consulares da Espanha no Brasil",
+            url: "https://www.exteriores.gob.es/Consulados/saopaulo/pt/ServiciosConsulares/Paginas/index.aspx"
+          },
+          {
+            title: "Ministerio de Asuntos Exteriores, Unión Europea y Cooperación",
+            url: "https://www.exteriores.gob.es"
+          }
+        ]
+      },
+      "ai_error"
+    ));
   }
 });
 

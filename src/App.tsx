@@ -368,6 +368,12 @@ export default function App() {
           `Novas rotinas, perguntas de múltipla escolha e insights incorporados ao banco de dados local com sucesso!`,
           `Fontes oficiais validadas e linkadas ao seu plano de estudos.`
         ]);
+        if (result.degraded) {
+          setScrapingLog(prev => [
+            ...prev,
+            `Aviso: a IA não respondeu; o conteúdo exibido é de contingência local (não foi obtido ao vivo).`
+          ]);
+        }
         setScrapedCount(result.scrapedSources?.length || 1);
         setScrapingSuccess(true);
       } else {
@@ -470,6 +476,11 @@ export default function App() {
         if (result.success && result.data) {
           setAgentSearchResult(result.data);
           setAgentSearchSources(result.sources || []);
+          if (result.degraded) {
+            setAgentSearchError(
+              "Aviso: a busca com IA não está disponível no momento. O resultado abaixo é de contingência local."
+            );
+          }
         } else {
           setAgentSearchError("Não foi possível analisar a resposta. Tente novamente.");
         }

@@ -28,6 +28,9 @@ const OPENAI_COMPATIBLE: Record<string, string> = {
 
 // ponytail: conveniência; ids de modelo mudam — sobreponha sempre com LLM_MODEL.
 const DEFAULT_MODELS: Record<string, string> = {
+  // ATENÇÃO: verifique o id contra a documentação atual de @google/genai.
+  // "gemini-3.5-flash" pode não existir — use LLM_MODEL=<id-válido> no .env.
+  // IDs validados em 2026-06-28: gemini-2.0-flash, gemini-1.5-flash.
   gemini: "gemini-3.5-flash",
   anthropic: "claude-sonnet-4-6",
   openai: "gpt-4o-mini",
