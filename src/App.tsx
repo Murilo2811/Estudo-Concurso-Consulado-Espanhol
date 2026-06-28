@@ -29,6 +29,8 @@ import {
   AlertTriangle,
   ExternalLink,
   Volume2,
+  Menu,
+  X,
   VolumeX,
   Sliders,
   Settings
@@ -85,6 +87,9 @@ export default function App() {
   // Audio Speech (TTS) states
   const [activeSpeakingId, setActiveSpeakingId] = useState<string | null>(null);
   const [showTtsSettings, setShowTtsSettings] = useState<boolean>(false);
+
+  // Mobile sidebar drawer state
+  const [sidebarOpen, setSidebarOpen] = useState<boolean>(false);
   const [systemVoices, setSystemVoices] = useState<SpeechSynthesisVoice[]>([]);
 
   // Load available system voices
@@ -605,44 +610,54 @@ export default function App() {
     <div className="flex flex-col h-screen w-full bg-slate-50 font-sans text-slate-900 overflow-hidden" id="app-root">
       
       {/* HEADER: Language Toggles and User Level Info */}
-      <header className="h-16 bg-white border-b border-slate-200 flex items-center justify-between px-8 shrink-0" id="app-header">
-        <div className="flex items-center space-x-3 cursor-pointer" onClick={() => setCurrentView("dashboard")}>
-          <div className="w-10 h-10 bg-[#AA151B] rounded flex flex-col items-center justify-center border border-[#AA151B]/20 shadow-xs">
-            <span className="text-white font-black text-sm tracking-tight">ESP</span>
-            <div className="w-full h-1 bg-[#F1BF00]"></div>
-          </div>
-          <div>
-            <h1 className="text-md font-bold tracking-tight text-slate-800">{getTranslation("title")}</h1>
-            <p className="text-[11px] text-slate-500 font-bold uppercase tracking-wider">{getTranslation("subtitle")}</p>
+      <header className="h-14 md:h-16 bg-white border-b border-slate-200 flex items-center justify-between px-3 md:px-8 shrink-0" id="app-header">
+        <div className="flex items-center gap-2 md:gap-3 min-w-0">
+          {/* Mobile hamburger */}
+          <button
+            onClick={() => setSidebarOpen(!sidebarOpen)}
+            className="p-2 rounded-lg hover:bg-slate-100 text-slate-600 cursor-pointer md:hidden"
+            aria-label="Menu"
+          >
+            <Menu className="w-5 h-5" />
+          </button>
+          <div className="flex items-center gap-2 md:gap-3 cursor-pointer min-w-0" onClick={() => { setCurrentView("dashboard"); setSidebarOpen(false); }}>
+            <div className="w-8 h-8 md:w-10 md:h-10 bg-[#AA151B] rounded flex flex-col items-center justify-center border border-[#AA151B]/20 shadow-xs shrink-0">
+              <span className="text-white font-black text-[10px] md:text-sm tracking-tight">ESP</span>
+              <div className="w-full h-0.5 md:h-1 bg-[#F1BF00]"></div>
+            </div>
+            <div className="hidden sm:block">
+              <h1 className="text-sm md:text-md font-bold tracking-tight text-slate-800">{getTranslation("title")}</h1>
+              <p className="text-[10px] md:text-[11px] text-slate-500 font-bold uppercase tracking-wider">{getTranslation("subtitle")}</p>
+            </div>
           </div>
         </div>
 
         {/* Global Controls & Profile details */}
-        <div className="flex items-center space-x-6">
+        <div className="flex items-center gap-2 md:gap-6">
           {/* Dual Language Selector Button */}
-          <div className="flex bg-slate-100 p-1 rounded-lg border border-slate-200">
+          <div className="flex bg-slate-100 p-0.5 md:p-1 rounded-lg border border-slate-200">
             <button 
               onClick={() => setLanguage("es")}
-              className={`px-4 py-1 rounded-md text-xs font-semibold cursor-pointer transition-all ${language === "es" ? "bg-white text-slate-800 shadow-xs" : "text-slate-500 hover:text-slate-800"}`}
+              className={`px-2 md:px-4 py-1 rounded-md text-[10px] md:text-xs font-semibold cursor-pointer transition-all ${language === "es" ? "bg-white text-slate-800 shadow-xs" : "text-slate-500 hover:text-slate-800"}`}
               id="btn-lang-es"
             >
-              Español
+              ES
             </button>
             <button 
               onClick={() => setLanguage("pt")}
-              className={`px-4 py-1 rounded-md text-xs font-semibold cursor-pointer transition-all ${language === "pt" ? "bg-white text-slate-800 shadow-xs" : "text-slate-500 hover:text-slate-800"}`}
+              className={`px-2 md:px-4 py-1 rounded-md text-[10px] md:text-xs font-semibold cursor-pointer transition-all ${language === "pt" ? "bg-white text-slate-800 shadow-xs" : "text-slate-500 hover:text-slate-800"}`}
               id="btn-lang-pt"
             >
-              Português BR
+              PT
             </button>
           </div>
 
-          <div className="flex items-center space-x-3 border-l pl-6 border-slate-200">
-            <div className="text-right hidden sm:block">
+          <div className="flex items-center gap-2 md:gap-3 md:border-l md:pl-6 border-slate-200">
+            <div className="text-right hidden md:block">
               <p className="text-xs font-bold text-slate-800">Aspirante Consular</p>
               <p className="text-[10px] text-green-600 font-extrabold uppercase tracking-widest">{getTranslation("userLevel")}</p>
             </div>
-            <div className="w-9 h-9 bg-gradient-to-tr from-[#AA151B] to-[#F1BF00] rounded-full border-2 border-white shadow-sm flex items-center justify-center text-white font-bold text-xs">
+            <div className="w-8 h-8 md:w-9 md:h-9 bg-gradient-to-tr from-[#AA151B] to-[#F1BF00] rounded-full border-2 border-white shadow-sm flex items-center justify-center text-white font-bold text-[10px] md:text-xs">
               AC
             </div>
           </div>
@@ -652,17 +667,36 @@ export default function App() {
       {/* WORKSPACE AREA */}
       <div className="flex flex-1 overflow-hidden" id="workspace-layout">
         
+        {/* MOBILE SIDEBAR BACKDROP */}
+        {sidebarOpen && (
+          <div
+            className="fixed inset-0 bg-black/40 z-40 md:hidden"
+            onClick={() => setSidebarOpen(false)}
+          />
+        )}
+
         {/* SIDEBAR: Navigation list of Consular study areas */}
-        <nav className="w-64 bg-white border-r border-slate-200 flex flex-col p-4 space-y-1 shrink-0" id="navigation-sidebar">
+        <nav className={`fixed md:static inset-y-0 left-0 z-50 w-72 md:w-64 bg-white border-r border-slate-200 flex flex-col p-4 space-y-1 shrink-0 transform transition-transform duration-300 ease-in-out ${
+          sidebarOpen ? 'translate-x-0' : '-translate-x-full md:translate-x-0'
+        }`} id="navigation-sidebar">
           <div className="flex items-center justify-between mb-4 px-3">
             <h3 className="text-[11px] font-extrabold text-slate-400 uppercase tracking-widest">{getTranslation("studyAreas")}</h3>
-            <button 
-              onClick={loadDatabase} 
-              title="Recarregar dados"
-              className="p-1 rounded hover:bg-slate-50 text-slate-400 hover:text-slate-600 cursor-pointer"
-            >
-              <RefreshCw className="w-3.5 h-3.5" />
-            </button>
+            <div className="flex items-center gap-1">
+              <button 
+                onClick={loadDatabase} 
+                title="Recarregar dados"
+                className="p-1 rounded hover:bg-slate-50 text-slate-400 hover:text-slate-600 cursor-pointer"
+              >
+                <RefreshCw className="w-3.5 h-3.5" />
+              </button>
+              <button
+                onClick={() => setSidebarOpen(false)}
+                className="p-1 rounded hover:bg-slate-50 text-slate-400 hover:text-slate-600 cursor-pointer md:hidden"
+                aria-label="Fechar menu"
+              >
+                <X className="w-4 h-4" />
+              </button>
+            </div>
           </div>
           
           {loading ? (
@@ -679,6 +713,7 @@ export default function App() {
                     onClick={() => {
                       setSelectedAreaId(area.id);
                       setCurrentView("area_detail");
+                      setSidebarOpen(false);
                     }}
                     className={`w-full text-left flex items-center justify-between p-3 rounded-xl transition-all cursor-pointer group ${
                       isSelected 
@@ -702,7 +737,7 @@ export default function App() {
 
               <div className="border-t border-slate-100 my-4 pt-4 space-y-1">
                 <button
-                  onClick={() => setCurrentView("dashboard")}
+                  onClick={() => { setCurrentView("dashboard"); setSidebarOpen(false); }}
                   className={`w-full text-left flex items-center space-x-3 p-3 rounded-xl text-xs font-bold cursor-pointer transition-all ${currentView === "dashboard" ? "bg-slate-100 text-slate-800" : "text-slate-600 hover:bg-slate-50"}`}
                   id="nav-dashboard-btn"
                 >
@@ -713,6 +748,7 @@ export default function App() {
                 <button
                   onClick={() => {
                     startQuiz();
+                    setSidebarOpen(false);
                   }}
                   className={`w-full text-left flex items-center space-x-3 p-3 rounded-xl text-xs font-bold cursor-pointer transition-all ${currentView === "quiz" ? "bg-slate-100 text-slate-800" : "text-slate-600 hover:bg-slate-50"}`}
                   id="nav-quiz-btn"
@@ -722,7 +758,7 @@ export default function App() {
                 </button>
 
                 <button
-                  onClick={() => setCurrentView("scraper")}
+                  onClick={() => { setCurrentView("scraper"); setSidebarOpen(false); }}
                   className={`w-full text-left flex items-center space-x-3 p-3 rounded-xl text-xs font-bold cursor-pointer transition-all ${currentView === "scraper" ? "bg-slate-100 text-slate-800" : "text-slate-600 hover:bg-slate-50"}`}
                   id="nav-scraper-btn"
                 >
@@ -731,7 +767,7 @@ export default function App() {
                 </button>
 
                 <button
-                  onClick={() => setCurrentView("insights")}
+                  onClick={() => { setCurrentView("insights"); setSidebarOpen(false); }}
                   className={`w-full text-left flex items-center space-x-3 p-3 rounded-xl text-xs font-bold cursor-pointer transition-all ${currentView === "insights" ? "bg-slate-100 text-slate-800" : "text-slate-600 hover:bg-slate-50"}`}
                   id="nav-insights-btn"
                 >
@@ -740,7 +776,7 @@ export default function App() {
                 </button>
 
                 <button
-                  onClick={() => setCurrentView("agent_search")}
+                  onClick={() => { setCurrentView("agent_search"); setSidebarOpen(false); }}
                   className={`w-full text-left flex items-center space-x-3 p-3 rounded-xl text-xs font-bold cursor-pointer transition-all ${currentView === "agent_search" ? "bg-slate-100 text-slate-800" : "text-slate-600 hover:bg-slate-50"}`}
                   id="nav-agent-search-btn"
                 >
@@ -925,7 +961,7 @@ export default function App() {
         </nav>
 
         {/* MAIN DISPLAY VIEW */}
-        <main className="flex-1 p-8 overflow-hidden flex flex-col bg-slate-50" id="main-content-display">
+        <main className="flex-1 p-3 md:p-8 overflow-hidden flex flex-col bg-slate-50" id="main-content-display">
           
           {loading ? (
             <div className="flex-1 flex flex-col items-center justify-center" id="main-view-loading">
@@ -933,20 +969,20 @@ export default function App() {
               <p className="text-xs font-bold text-slate-500 mt-3">Carregando banco de dados de serviços consulares...</p>
             </div>
           ) : (
-            <div className="flex-1 overflow-y-auto space-y-6 max-w-5xl mx-auto w-full pr-2" id="scrollable-main-container">
+            <div className="flex-1 overflow-y-auto space-y-4 md:space-y-6 max-w-5xl mx-auto w-full pr-0 md:pr-2" id="scrollable-main-container">
               
               {/* --- VIEW: DASHBOARD --- */}
               {currentView === "dashboard" && (
                 <div className="space-y-6" id="dashboard-view">
                   
                   {/* Hero Intro banner */}
-                  <div className="bg-gradient-to-r from-slate-900 to-indigo-950 text-white p-8 rounded-3xl relative overflow-hidden shadow-sm" id="dashboard-hero-banner">
+                  <div className="bg-gradient-to-r from-slate-900 to-indigo-950 text-white p-5 md:p-8 rounded-2xl md:rounded-3xl relative overflow-hidden shadow-sm" id="dashboard-hero-banner">
                     <div className="relative z-10 max-w-2xl">
                       <div className="inline-flex items-center space-x-2 bg-indigo-500/20 text-indigo-200 px-3 py-1 rounded-full text-[10px] font-bold uppercase tracking-widest mb-4">
                         <Sparkles className="w-3 h-3 text-indigo-400" />
                         <span>ESTUDO DE ALTO IMPACTO</span>
                       </div>
-                      <h2 className="text-3xl font-extrabold tracking-tight text-white mb-2">
+                      <h2 className="text-xl md:text-3xl font-extrabold tracking-tight text-white mb-2">
                         {language === "es" ? "Concurso Consulado de España" : "Concurso do Consulado da Espanha"}
                       </h2>
                       <p className="text-xs text-slate-300 leading-relaxed max-w-xl">
@@ -2010,6 +2046,34 @@ export default function App() {
         </aside>
 
       </div>
+
+      {/* MOBILE BOTTOM NAVIGATION BAR */}
+      <nav className="md:hidden fixed bottom-0 left-0 right-0 z-30 bg-white border-t border-slate-200 flex items-center justify-around px-1 safe-area-pb" id="mobile-bottom-nav">
+        {[
+          { view: "dashboard" as const, icon: <Globe className="w-5 h-5" />, label: language === "es" ? "Inicio" : "Início" },
+          { view: "quiz" as const, icon: <BookOpen className="w-5 h-5" />, label: language === "es" ? "Simulado" : "Simulado", action: () => startQuiz() },
+          { view: "scraper" as const, icon: <RefreshCw className="w-5 h-5" />, label: "Scraper" },
+          { view: "agent_search" as const, icon: <Search className="w-5 h-5" />, label: language === "es" ? "Buscar" : "Buscar" },
+          { view: "insights" as const, icon: <Sparkles className="w-5 h-5" />, label: "Insights" },
+        ].map(item => (
+          <button
+            key={item.view}
+            onClick={() => {
+              if (item.action) item.action();
+              else setCurrentView(item.view);
+            }}
+            className={`flex flex-col items-center justify-center py-2 px-1 min-w-[56px] min-h-[48px] rounded-lg cursor-pointer transition-colors ${
+              currentView === item.view
+                ? "text-[#AA151B]"
+                : "text-slate-400 hover:text-slate-600"
+            }`}
+          >
+            {item.icon}
+            <span className="text-[9px] font-bold mt-0.5 leading-tight">{item.label}</span>
+          </button>
+        ))}
+      </nav>
+
     </div>
   );
 }

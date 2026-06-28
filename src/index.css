@@ -1,1 +1,13 @@
 @import "tailwindcss";
+
+/* Mobile PWA: safe area for iOS notch/home indicator */
+.safe-area-pb {
+  padding-bottom: env(safe-area-inset-bottom, 8px);
+}
+
+/* Bottom spacer: prevents main content from hiding behind fixed bottom nav */
+@media (max-width: 767px) {
+  #scrollable-main-container {
+    padding-bottom: 72px;
+  }
+}
